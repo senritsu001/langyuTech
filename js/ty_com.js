@@ -80,29 +80,29 @@ $(window).load(function () {
             $progress_bar_color_init = $progress_bar_color_init + 1;
             switch ($progress_bar_color_init) {
                 case 1:
-                    $bar.css({background: "#0071c5"});
+                    $bar.css({background: "#004196"});
                     break;
                 case 2:
-                    $bar.css({background: "#0071c5"});
+                    $bar.css({background: "#004196"});
                     break;
                 case 3:
-                    $bar.css({background: "#0071c5"});
+                    $bar.css({background: "#004196"});
                     $progress_bar_color_init = 0;
                     break;
             }
         }
     }
 
-    var barInterval = setInterval(progressBarCarousel, interval);//set interval to progressBarCarousel function
-    if (!(/Mobi/.test(navigator.userAgent))) {//tests if it isn't mobile
-        $crsl.hover(function () {
-                clearInterval(barInterval);
-            },
-            function () {
-                barInterval = setInterval(progressBarCarousel, interval);
-            }
-        );
-    }
+    // var barInterval = setInterval(progressBarCarousel, interval);//set interval to progressBarCarousel function
+    // if (!(/Mobi/.test(navigator.userAgent))) {//tests if it isn't mobile
+    //     $crsl.hover(function () {
+    //             clearInterval(barInterval);
+    //         },
+    //         function () {
+    //             barInterval = setInterval(progressBarCarousel, interval);
+    //         }
+    //     );
+    // }
 
 });
 
@@ -154,4 +154,3 @@ function block_toggle(target, active_icon) {
     $("#" + target).fadeToggle(800);
     $("#" + active_icon).toggleClass("glyphicon glyphicon-chevron-down").toggleClass("glyphicon glyphicon-chevron-up");
 }
-

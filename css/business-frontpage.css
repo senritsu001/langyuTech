@@ -127,7 +127,7 @@ html {
 }
 
 .navbar-custom .navbar-toggle {
-    background-color: #0071c5;
+    background-color: #004196;
 }
 
 .navbar-custom .icon-bar {
@@ -232,7 +232,7 @@ html {
    // text-decoration: none;
    // border-top: solid 3px #33aa33; */
     font-size: 18px !important;
-    color: #0071c5 !important;
+    color: #004196 !important;
 }
 
 .hvr-underline-from-left:active:after,
@@ -248,7 +248,7 @@ html {
     left: 0;
     right: 100%;
     top: 0;
-    background: #0071c5;
+    background: #004196;
     height: 3px;
     -webkit-transition-property: right;
     transition-property: right;
@@ -259,12 +259,12 @@ html {
 }
 
 .business_description {
-    border-left: 5px solid #0071c5;
+    border-left: 5px solid #004196;
     padding-left: 12px;
 }
 
 .business_description_expansion {
-    border-left: 5px solid #0071c5;
+    border-left: 5px solid #004196;
     padding-left: 12px;
     margin-top: -2px;
 }
@@ -272,7 +272,7 @@ html {
 .business_description_more {
     display: block;
     text-align: right;
-    color: #0071c5;
+    color: #004196;
     margin-left: 30px;
 }
 
@@ -298,7 +298,7 @@ html {
     right: 40px;
     padding: 10px;
     color: #eee;
-    background: #0071c5;
+    background: #004196;
     border-radius: 5px;
     -webkit-border-radius: 5px;
     -moz-border-radius: 5px;
@@ -318,7 +318,7 @@ html {
 }
 
 a:hover {
-    color: #23527c;
+    color: #004196;
     text-decoration: underline;
 }
 
@@ -342,15 +342,15 @@ a:hover {
 }
 
 .myCarousel {
-    margin-top: -200px;
-    /* height: 100%; */
+    /* margin-top: -200px; */
+    height: 100%;
 }
 
 .carousel-inner .item {
     background: #a7cfdf; /* Old browsers */
-    background: -moz-linear-gradient(top, #a7cfdf 0%, #23538a 100%); /* FF3.6-15 */
-    background: -webkit-linear-gradient(top, #a7cfdf 0%, #23538a 100%); /* Chrome;10-25,Safari5.1-6 */
-    background: linear-gradient(to bottom, #a7cfdf 0%, #23538a 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    background: -moz-linear-gradient(top, #a7cfdf 0%, #004196 100%); /* FF3.6-15 */
+    background: -webkit-linear-gradient(top, #a7cfdf 0%, #004196 100%); /* Chrome;10-25,Safari5.1-6 */
+    background: linear-gradient(to bottom, #a7cfdf 0%, #004196 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
     filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#a7cfdf', endColorstr='#23538a', GradientType=0); /* IE6-9 */
     text-align: center;
     height: 100%; /*change as your needs*/
@@ -442,7 +442,7 @@ a:hover {
     }
     
     .nav-ul-li-hover:hover{
-        background-color: #0071c5;
+        background-color: #004196;
     }
 
     .head-logo {
@@ -499,7 +499,7 @@ a:hover {
 }
 
 .mail-icon, .phone-icon, .icon-normal {
-    color: #0071c5;
+    color: #004196;
 }
 
 .header-menu-font {
@@ -519,7 +519,7 @@ a:hover {
     height: 50px;
     line-height: 20px;
     margin: auto;
-    padding-left: 50%;
+    padding-left: 125%;
     margin-left: 0px !important;
     /* font-size: 20px !important; */
     /* padding-top: 3px; */
@@ -530,18 +530,18 @@ a:hover {
 
 .head-logo:hover {
     text-decoration: none;
-    /* color:#0071c5 !important; */
-    color:#325b94 !important;
+    /* color:#004196 !important; */
+    color:#004196 !important;
 }
 
 .head-logo a {
     text-decoration: none;
-    color:#005bac !important;
+    color:#004196 !important;
 }
 
 .hp-slide {
-    font-family: 'Lato', sans-serif;
-    color: #2e6da4;
+    font-family: 'Noto Sans JP', sans-serif;
+    color: #004196;
 }
 
 .carousel-caption-cs h3 {
@@ -554,7 +554,7 @@ a:hover {
 
 .carousel-caption-cs {
     position:absolute;
-    bottom: 200px;
+    bottom: 380px;
     text-align: left;
 }
 .navbar .navbar-toggle.collapsed .icon-bar:nth-of-type(1) {
@@ -686,14 +686,14 @@ a:hover {
 }
 
 .address-icon{
-    color: #0071c5;
+    color: #004196;
     font-size: 2ex;
 }
 
 #page-top {
     width: 50px;
     height: 50px;
-    background-color: #325b94;
+    background-color: #004196;
     position: fixed;
     right: 0;
     bottom: 0;
@@ -711,7 +711,7 @@ a:hover {
 }
 
 .navbar-right-custom {
-    margin-right: 4%;
+    margin-right: 16%;
 }
 
 .navbar-brand {
@@ -811,7 +811,7 @@ margin: 8px;
 }
 
 .fa-subway {
-    color: #0071c5;
+    color: #004196;
 }
 
 .btn-primary {

@@ -12,6 +12,7 @@
     <link rel="shortcut icon" href="images/logo/favicon.ico">
     <link rel="apple-touch-icon-precomposed" href="images/logo/langyuTech.png">
     <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link href="css/highlight.min.css" rel="stylesheet">
     <link href="css/business-frontpage.css" rel="stylesheet">
 </head>
@@ -19,7 +20,7 @@
 <body>
 <div id="ty_header_news"></div>
 <div id="header_image">
-    <header class="business-header-recruit business-header-small visible-xs-block visible-sm-block">
+    <header class="business-header-recruit business-header-small d-block d-md-none">
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
@@ -33,7 +34,7 @@
             </div>
         </div>
     </header>
-    <header class="business-header-recruit business-header-large visible-md-block visible-lg-block">
+    <header class="business-header-recruit business-header-large d-none d-md-block">
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
@@ -50,101 +51,136 @@
 </div>
 <div class="container">
     <hr>
-    <div class="row">
-        <div class="col-lg-10">
-            <h2 class="business_description">採用情報</h2>
-            <table class="table table-hover">
-                <tbody>
-                <tr>
-                    <th style="width: 22%">応募資格</th>
-                    <td >コンピュータ業界の実務経験者</td>
-                </tr>
-                <tr>
-                    <th>職種</th>
-                    <td >システムエンジニア
-                        <a href="#"></a>
-                    </td>
-                </tr>
-                <tr>
-                    <th>勤務地</th>
-                    <td >
-                        <p>主な東京都圏</p>
-                        <p>※お客様先に準じます</p>
-                    </td>
-                </tr>
-                <tr>
-                    <th>待遇</th>
-                    <td >経験、年齢を考慮の上、当社規程による</td>
-                </tr>
-                <tr>
-                    <th>雇用形態</th>
-                    <td >正社員・契約社員・個人事業主</td>
-                </tr>
-                <tr>
-                    <th>昇給・賞与</th>
-                    <td >実績・実力に応じて改定します</td>
-                </tr>
-                <tr>
-                    <th>応募書類</th>
-                    <td >
-                        <p>履歴書・職務経歴書</p>
-                        <p>※提出時には当社の『採用に伴う個人情報取扱について』に同意いただいております</p>
-                    </td>
-                </tr>
-                <tr>
-                    <th>選定方法</th>
-                    <td >
-                        面接・作文（システムエンジニア希望者には適性検査）
-                    </td>
-                </tr>
-                <tr>
-                    <th>休日・休暇</th>
-                    <td >
-                        週休2日制（土日）・祝日 ※お客様先に準じます。
-                    </td>
-                </tr>
-                <tr>
-                    <th>問合わせ</th>
-                    <td >
-                        <p>採用受付部門：総務人事部</p>
-                        <!-- <p>・採用受付担当：　日本朗裕</p> -->
-                        <!-- <p>・電話番号： 03-xxxx-xxxx</p> -->
-                        <p><span class="glyphicon glyphicon-envelope mail-icon"></span><a target="_blank" href="mailto:recruit@langyutech.jp?subject=募集">recruit@langyutech.jp</a></p>
-                    </td>
-                </tr>
-                </tbody>
-            </table>
-            <h2 class="business_description">パートナー募集</h2>
-            <table class="table table-hover">
-                <tbody>
-                <tr>
-                    <td >弊社では、現在事業拡大に向けて、IT分野の多様なニーズに対応できるよう、 IT人材・SESビジネスのパートナー企業様を募集中、WIN TO
-                        WINの関係を築いています。
-                        <p>電話やメールでのお問い合わせについては、ビジネスパートナー担当宛にお願いします。</p>
-                        <p><span class="glyphicon glyphicon-envelope mail-icon"></span><a target="_blank" href="mailto:info@langyutech.jp?subject=パートナー企業様を募集">info@langyutech.jp</a></p>
-                        <!-- <p><span class="glyphicon glyphicon-phone-alt phone-icon"></span>　03-xxxx-xxxx　日本朗裕</p> -->
-                    </td>
-                </tr>
-                </tbody>
-            </table>
-            <hr>
-        </div>
-        <div class="col-sm-4">
-            <h2 class="business_description">案件情報</h2>
-            <address>
-                <span class="glyphicon glyphicon-envelope mail-icon"></span><a target="_blank" href="mailto:support@langyutech.jp?subject=案件問い合わせ">support@langyutech.jp</a>
-            </address>
-            <a class="btn btn-primary" href="?index">案件IDで検索</a>
-            <!-- <a class="btn btn-success" href="?index">案件IDで検索</a> -->
-            <hr>
+    <!-- 採用情報セクション - より大気なデザイン -->
+    <div class="recruit-section">
+        <div class="row">
+            <div class="col-lg-12">
+                <!-- 採用情報カード -->
+                <div class="recruit-card">
+                    <div class="recruit-header">
+                        <div class="recruit-icon-wrapper">
+                            <i class="fa fa-users" aria-hidden="true"></i>
+                        </div>
+                        <h2 class="recruit-title">採用情報</h2>
+                    </div>
+                    <div class="recruit-content">
+                        <div class="recruit-info-grid">
+                            <div class="recruit-info-item">
+                                <div class="recruit-info-label">
+                                    <i class="fa fa-graduation-cap" aria-hidden="true"></i>
+                                    <span>応募資格</span>
+                                </div>
+                                <div class="recruit-info-value">コンピュータ業界の実務経験者</div>
+                            </div>
+                            <div class="recruit-info-item">
+                                <div class="recruit-info-label">
+                                    <i class="fa fa-briefcase" aria-hidden="true"></i>
+                                    <span>職種</span>
+                                </div>
+                                <div class="recruit-info-value">システムエンジニア</div>
+                            </div>
+                            <div class="recruit-info-item">
+                                <div class="recruit-info-label">
+                                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                    <span>勤務地</span>
+                                </div>
+                                <div class="recruit-info-value">
+                                    <p>主な東京都圏</p>
+                                    <p class="recruit-note">※お客様先に準じます</p>
+                                </div>
+                            </div>
+                            <div class="recruit-info-item">
+                                <div class="recruit-info-label">
+                                    <i class="fa fa-money" aria-hidden="true"></i>
+                                    <span>待遇</span>
+                                </div>
+                                <div class="recruit-info-value">経験、年齢を考慮の上、当社規程による</div>
+                            </div>
+                            <div class="recruit-info-item">
+                                <div class="recruit-info-label">
+                                    <i class="fa fa-id-card" aria-hidden="true"></i>
+                                    <span>雇用形態</span>
+                                </div>
+                                <div class="recruit-info-value">正社員・契約社員・個人事業主</div>
+                            </div>
+                            <div class="recruit-info-item">
+                                <div class="recruit-info-label">
+                                    <i class="fa fa-line-chart" aria-hidden="true"></i>
+                                    <span>昇給・賞与</span>
+                                </div>
+                                <div class="recruit-info-value">実績・実力に応じて改定します</div>
+                            </div>
+                            <div class="recruit-info-item">
+                                <div class="recruit-info-label">
+                                    <i class="fa fa-file-text" aria-hidden="true"></i>
+                                    <span>応募書類</span>
+                                </div>
+                                <div class="recruit-info-value">
+                                    <p>履歴書・職務経歴書</p>
+                                    <p class="recruit-note">※提出時には当社の『採用に伴う個人情報取扱について』に同意いただいております</p>
+                                </div>
+                            </div>
+                            <div class="recruit-info-item">
+                                <div class="recruit-info-label">
+                                    <i class="fa fa-check-circle" aria-hidden="true"></i>
+                                    <span>選定方法</span>
+                                </div>
+                                <div class="recruit-info-value">面接・作文（システムエンジニア希望者には適性検査）</div>
+                            </div>
+                            <div class="recruit-info-item">
+                                <div class="recruit-info-label">
+                                    <i class="fa fa-calendar" aria-hidden="true"></i>
+                                    <span>休日・休暇</span>
+                                </div>
+                                <div class="recruit-info-value">週休2日制（土日）・祝日 ※お客様先に準じます。</div>
+                            </div>
+                            <div class="recruit-info-item recruit-contact-item">
+                                <div class="recruit-info-label">
+                                    <i class="fa fa-envelope" aria-hidden="true"></i>
+                                    <span>問合わせ</span>
+                                </div>
+                                <div class="recruit-info-value">
+                                    <p class="recruit-contact-dept">採用受付部門：総務人事部</p>
+                                    <p class="recruit-contact-email">
+                                        <i class="fa fa-envelope-o" aria-hidden="true"></i>
+                                        <a href="mailto:recruit@langyutech.jp?subject=募集" target="_blank">recruit@langyutech.jp</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- パートナー募集カード -->
+                <div class="recruit-card partner-card">
+                    <div class="recruit-header">
+                        <div class="recruit-icon-wrapper partner-icon-wrapper">
+                            <i class="fa fa-handshake-o" aria-hidden="true"></i>
+                        </div>
+                        <h2 class="recruit-title">パートナー募集</h2>
+                    </div>
+                    <div class="recruit-content">
+                        <div class="partner-content">
+                            <p class="partner-description">
+                                弊社では、現在事業拡大に向けて、IT分野の多様なニーズに対応できるよう、IT人材・SESビジネスのパートナー企業様を募集中、WIN TO WINの関係を築いています。
+                            </p>
+                            <p class="partner-note">電話やメールでのお問い合わせについては、ビジネスパートナー担当宛にお願いします。</p>
+                            <div class="partner-contact">
+                                <i class="fa fa-envelope-o" aria-hidden="true"></i>
+                                <a href="mailto:info@langyutech.jp?subject=パートナー企業様を募集" target="_blank">info@langyutech.jp</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
+    <hr>
     <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
         <div class="modal-dialog" role="document">
             <div class="modal-content">
                 <div class="modal-header">
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
-                            aria-hidden="true">&times;</span></button>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                     <h4 class="modal-title" id="myModalLabel">案件問い合わせ</h4>
                 </div>
                 <div class="modal-body">
@@ -168,7 +204,7 @@
                     </div>
                 </div>
                 <div class="modal-footer">
-                    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
                     <a class="btn btn-primary" id="getJob">検索</a>
                 </div>
             </div>
@@ -185,10 +221,10 @@
     function doSearch(jobId) {
         if (typeof jobId === 'undefined' || !jobId) {
             jobId = $('#jobid').val();
-        } else if (jobId === 'index') {
-            // just show index info
         } else {
-            $('#jobid').val(jobId);
+            if (jobId !== 'index') {
+                $('#jobid').val(jobId);
+            }
         }
         $('#jobNotFound').addClass('hidden');
         $('#jobDetail').empty();
@@ -209,28 +245,33 @@
         });
     }
 
-    $('#jobForm').submit(function (e) {
-        e.preventDefault();
-        doSearch();
+    $(document).ready(function() {
+        $('#jobForm').submit(function (e) {
+            e.preventDefault();
+            doSearch();
+        });
+        
+        $('#getJob').click(function () {
+            doSearch();
+        });
+
+        // Support URL ?serachKey
+        if (window.location.search.length > 1) {
+            doSearch(window.location.search.replace('\?', ''))
+        }
+        
+        // Init only once
+        marked.setOptions({langPrefix: '', headerPrefix: 'TS'});
+        hljs.initHighlighting();
+        
+        // Recruit web hacker!
+        console.log(
+            "======================================\n" +
+            "Web好きのあなた、ぜひ日本朗裕 へご加入を期待しています。\n" +
+            "お問い合わの際に、タイトルに「From console」お付き頂ければ、\n" +
+            "VIP対応させて頂きます。\n" +
+            "======================================\n");
     });
-    $('#getJob').click(function () {
-        doSearch();
-    });
-    // Support URL ?serachKey
-    if (window.location.search.length > 1) {
-        doSearch(window.location.search.replace('\?', ''))
-    }
-    ;
-    // Init only once
-    marked.setOptions({langPrefix: '', headerPrefix: 'TS'});
-    hljs.initHighlighting();
-    // Recruit web hacker!
-    console.log(
-        "======================================\n" +
-        "Web好きのあなた、ぜひ日本朗裕 へご加入を期待しています。\n" +
-        "お問い合わの際に、タイトルに「From console」お付き頂ければ、\n" +
-        "VIP対応させて頂きます。\n" +
-        "======================================\n");
 </script>
 </body>
 </html>

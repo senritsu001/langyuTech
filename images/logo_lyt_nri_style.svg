@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+  <!-- L - Bold, clean block letter -->
+  <rect x="8" y="8" width="18" height="64" fill="#005bac"/>
+  <rect x="8" y="54" width="44" height="18" fill="#005bac"/>
+  
+  <!-- Y - Simple geometric shape with clean lines -->
+  <rect x="72" y="8" width="16" height="30" fill="#005bac"/>
+  <rect x="88" y="8" width="16" height="30" fill="#005bac"/>
+  <rect x="72" y="38" width="32" height="34" fill="#005bac"/>
+  
+  <!-- T - Bold horizontal bar with centered vertical stem -->
+  <rect x="116" y="8" width="56" height="18" fill="#005bac"/>
+  <rect x="132" y="26" width="24" height="46" fill="#005bac"/>
+</svg>

@@ -22,7 +22,7 @@
 <body>
 <div id="ty_header_news"></div>
 <div id="header_image">
-    <header class="business-header-access business-header-small visible-xs-block visible-sm-block">
+    <header class="business-header-access business-header-small d-block d-md-none">
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
@@ -37,7 +37,7 @@
             </div>
         </div>
     </header>
-    <header class="business-header-access business-header-large visible-md-block visible-lg-block">
+    <header class="business-header-access business-header-large d-none d-md-block">
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
@@ -55,44 +55,141 @@
 </div>
 <div class="container">
     <hr>
-    <div class="row">
-        <div class="col-sm-4">
-            <h2 class="business_description">お問い合せ</h2>
-            <address>
-                <!-- <span class="glyphicon glyphicon-phone-alt icon_right phone-icon"></span>電話番号: <span>03-xxxx-xxxx</span> -->
-                <br><span class="glyphicon glyphicon-envelope icon_right mail-icon"></span>メール: 
-                <a target="_blank" href="mailto:info@langyutech.jp?subject=お問い合わせ">info@langyutech.jp</a>
-            </address>
-            <a class="btn btn-primary" id="inquire" href="inquire.html">お問い合わせフォーム</a>
-        </div>
-        <div class="col-sm-8">
-            <h2 class=""><i class="fa fa-wechat" style="font-size:24px; color:#005bac"></i>WeChatでご連絡</h2>
-            <img src="images/lytWechatQR.jpg" width="120px">
-            <span></span>
+    <div class="contact-section">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="contact-card">
+                    <div class="contact-header">
+                        <div class="contact-icon-wrapper">
+                            <i class="fa fa-envelope" aria-hidden="true"></i>
+                        </div>
+                        <h2 class="contact-title">お問い合せ</h2>
+                    </div>
+                    <div class="contact-content">
+                        <div class="contact-item">
+                            <i class="fa fa-envelope-o contact-item-icon" aria-hidden="true"></i>
+                            <div class="contact-item-content">
+                                <span class="contact-label">メール</span>
+                                <a href="mailto:info@langyutech.jp?subject=お問い合わせ" class="contact-link" target="_blank">info@langyutech.jp</a>
+                            </div>
+                        </div>
+                        <div class="contact-action">
+                            <a class="btn btn-contact-form" href="inquire.html">
+                                <i class="fa fa-file-text-o" aria-hidden="true"></i>
+                                お問い合わせフォーム
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="contact-card wechat-card">
+                    <div class="contact-header">
+                        <div class="contact-icon-wrapper wechat-icon-wrapper">
+                            <i class="fa fa-wechat" aria-hidden="true"></i>
+                        </div>
+                        <h2 class="contact-title">WeChatでご連絡</h2>
+                    </div>
+                    <div class="contact-content wechat-content">
+                        <div class="wechat-qr-wrapper">
+                            <img src="images/lytWechatQR.jpg" alt="WeChat QR Code" class="wechat-qr">
+                        </div>
+                        <p class="wechat-description">QRコードをスキャンして<br>WeChatでお問い合わせください</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
-    <!-- /.row -->
     <hr>
     <div id="access1" class="row">
         <div class="col-md-12">
-            <!-- <h3><span class="address-icon">■</span>本社</h3><br> -->
-            <div class="col-sm-4">
-                <h3 class="business_description_expansion">アクセス</h3>
-                <address>
-                    <!-- <h3><span class="address-icon">■</span> 本社</h3> -->
-                    〒101-0032<br> 東京都千代田区岩本町二丁目7番13号
-                    </br> 渡辺ビル3階
-                    </br>
-                    <h4><i class="fa fa-subway"></i> 最寄りの駅</h4>
-                        ・神田駅(JR)            徒歩10分
-                    <br>・秋葉原駅(JR) 昭和通り口より 徒歩10分
-                    <br>・岩本町駅(都営新宿線)   徒歩5分
-                    <br>・小伝馬町駅(日比谷線)   徒歩5分
-                </address>
+            <div class="col-sm-12 access-info-container">
+                <div class="access-header-section">
+                    <h2 class="access-main-title">アクセス</h2>
+                </div>
+                <div class="row access-content-section">
+                    <div class="col-md-6 access-address-section">
+                        <div class="access-info-box">
+                            <h3 class="access-section-title">
+                                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                所在地
+                            </h3>
+                            <div class="access-address-detail">
+                                <p class="access-postal-code">〒101-0032</p>
+                                <p class="access-address-line">東京都千代田区岩本町二丁目7番13号</p>
+                                <p class="access-building">渡辺ビル3階</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 access-station-section">
+                        <div class="access-info-box">
+                            <h3 class="access-section-title">
+                                <i class="fa fa-subway" aria-hidden="true"></i>
+                                最寄りの駅
+                            </h3>
+                            <table class="station-table">
+                                <thead>
+                                    <tr>
+                                        <th>駅名</th>
+                                        <th>出口</th>
+                                        <th>徒歩時間</th>
+                                        <th>アクセス</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>秋葉原駅</td>
+                                        <td>昭和通り口</td>
+                                        <td>徒歩10分</td>
+                                        <td>
+                                            <a href="https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%B2%A9%E6%9C%AC%E7%94%BA%E4%BA%8C%E4%B8%81%E7%9B%AE7%E7%95%AA13%E5%8F%B7+%E6%B8%A1%E8%BE%BA%E3%83%93%E3%83%AB&origin=秋葉原駅" target="_blank" class="btn-route">ルート</a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>岩本町駅</td>
+                                        <td>3番出口</td>
+                                        <td>徒歩5分</td>
+                                        <td>
+                                            <a href="https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%B2%A9%E6%9C%AC%E7%94%BA%E4%BA%8C%E4%B8%81%E7%9B%AE7%E7%95%AA13%E5%8F%B7+%E6%B8%A1%E8%BE%BA%E3%83%93%E3%83%AB&origin=岩本町駅" target="_blank" class="btn-route">ルート</a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>神田駅</td>
+                                        <td>万世橋口</td>
+                                        <td>徒歩10分</td>
+                                        <td>
+                                            <a href="https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%B2%A9%E6%9C%AC%E7%94%BA%E4%BA%8C%E4%B8%81%E7%9B%AE7%E7%95%AA13%E5%8F%B7+%E6%B8%A1%E8%BE%BA%E3%83%93%E3%83%AB&origin=神田駅" target="_blank" class="btn-route">ルート</a>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>小伝馬町駅</td>
+                                        <td>3番出口</td>
+                                        <td>徒歩5分</td>
+                                        <td>
+                                            <a href="https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%B2%A9%E6%9C%AC%E7%94%BA%E4%BA%8C%E4%B8%81%E7%9B%AE7%E7%95%AA13%E5%8F%B7+%E6%B8%A1%E8%BE%BA%E3%83%93%E3%83%AB&origin=小伝馬町駅" target="_blank" class="btn-route">ルート</a>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div id="gMap" class="embed-responsive embed-responsive-5by2 map-bottom">
-                <!-- <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.3490529928245!2d139.7739552757565!3d35.69302712932596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188eabbcce1b71%3A0x94ade7fb43882c05!2z44CSMTAxLTAwMzIg5p2x5Lqs6YO95Y2D5Luj55Sw5Yy65bKp5pys55S677yS5LiB55uu77yX4oiS77yR77yTIOa4oei-uuODk-ODqw!5e0!3m2!1sja!2sjp!4v1736501694419!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> -->
-                <iframe src="https://www.google.com/maps/d/embed?mid=1CIcEomSkgYaJ6m6OPuhBdXIKn0eeVxU&hl=ja&ehbc=2E312F" width="640" height="480"></iframe>
+            <div class="col-sm-12">
+                <div id="gMap" class="map-container-large" style="position: relative;">
+                    <div class="nri-map-info-panel">
+                        <div class="nri-map-company-name">日本朗裕株式会社 本社</div>
+                        <div class="nri-map-address">日本、〒101-0032 東京都千代田区岩本町二丁目7番13号 渡辺ビル3階</div>
+                        <div class="nri-map-actions-inline">
+                            <a href="https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%B2%A9%E6%9C%AC%E7%94%BA%E4%BA%8C%E4%B8%81%E7%9B%AE7%E7%95%AA13%E5%8F%B7+%E6%B8%A1%E8%BE%BA%E3%83%93%E3%83%AB" target="_blank" class="nri-map-route-btn">
+                                <i class="fa fa-directions" aria-hidden="true"></i>
+                                ルート
+                            </a>
+                            <a href="https://www.google.com/maps/search/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%B2%A9%E6%9C%AC%E7%94%BA%E4%BA%8C%E4%B8%81%E7%9B%AE7%E7%95%AA13%E5%8F%B7+%E6%B8%A1%E8%BE%BA%E3%83%93%E3%83%AB" target="_blank" class="nri-map-enlarge-link">拡大地図を表示</a>
+                        </div>
+                    </div>
+                    <iframe id="gMapFrame" src="https://www.google.com/maps?q=東京都千代田区岩本町二丁目7番13号+渡辺ビル&hl=ja&z=20&output=embed" style="border:0; width:100%; height:700px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
             </div>
         </div>
     </div>

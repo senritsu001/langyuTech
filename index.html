@@ -12,140 +12,164 @@
     <link rel="shortcut icon" href="images/logo/favicon.ico">
     <link rel="apple-touch-icon-precomposed" href="images/logo/日本朗裕_180x180.jpg">
     <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link href="css/business-frontpage.css" rel="stylesheet">
     <link href="css/animate.css" rel="stylesheet">
+    <style>
+        /* NRIスタイルのページではcarouselを非表示 */
+        .myCarousel {
+            display: none !important;
+        }
+    </style>
 </head>
 <body>
     <div id="ty_header"></div>
+    <!-- NRIスタイルの背景（グラデーション+3Dグラフィック）+ 1.0バージョンの文字 -->
+    <div class="nri-hero-background-section">
+        <div class="nri-hero-background">
+            <div class="nri-hero-graphics">
+                <div class="nri-graphic-sphere nri-sphere-1"></div>
+                <div class="nri-graphic-sphere nri-sphere-2"></div>
+                <div class="nri-graphic-sphere nri-sphere-3"></div>
+                <div class="nri-graphic-grid"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="nri-hero-content-overlay">
+                        <h3 class="nri-hero-main-title">日本朗裕のメッセージ</h3>
+                        <p class="nri-hero-subtitle">「INNOVATE, COLLABORATE, EVOLVE」を理念に、</p>
+                        <p class="nri-hero-subtitle">お客様と共に未来を創り、信頼と成長を重ねます。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <div class="container">
-        <hr>
-        <div class="row">
-            <div class="col-sm-10">
-                <h2 class="business_description">企業理念</h2>
-                <div >
-                    <h3>未来を創る、共に進化する</h3>
-                    <p>私たちは、最先端の技術と革新を駆使し、
-                    お客様と共に未来の可能性を切り拓き、
-                    持続可能な成長を実現します。</p>
-                    <!-- ・先端技術と革新性</h4>
-                    <p>最新技術を活用し、信頼性の高いソフトウェアとサービスを提供します。</p>
-                    <h4>・情報セキュリティとプライバシー保護</h4>
-                    <p>お客様のデータを最優先に考え、徹底した管理で安心をお届けします。</p>
-                    <h4>・柔軟で迅速な顧客対応</h4>
-                    <p>多様なニーズに応える柔軟性と、丁寧なサポート体制で満足度向上を目指します。</p> -->
+        <!-- 企業理念セクション -->
+        <div class="homepage-philosophy-section">
+            <div class="philosophy-card">
+                <div class="philosophy-header">
+                    <div class="philosophy-icon-wrapper">
+                        <i class="fa fa-lightbulb-o" aria-hidden="true"></i>
+                    </div>
+                    <h2 class="philosophy-title">企業理念</h2>
+                </div>
+                <div class="philosophy-content">
+                    <h3 class="philosophy-motto">未来を創る、共に進化する</h3>
+                    <p class="philosophy-description">私たちは、最先端の技術と革新を駆使し、お客様と共に未来の可能性を切り拓き、持続可能な成長を実現します。</p>
                 </div>
             </div>
         </div>
-        <hr>
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="row">
-                    <div class="col-sm-10">
-                        <h2 class="business_description">ニュースリリース</h2>
+
+        <!-- ニュースリリースセクション -->
+        <div class="homepage-news-section">
+            <div class="news-card">
+                <div class="news-header">
+                    <div class="news-header-left">
+                        <div class="news-icon-wrapper">
+                            <i class="fa fa-newspaper-o" aria-hidden="true"></i>
+                        </div>
+                        <h2 class="news-title">ニュースリリース</h2>
                     </div>
-                    <div class="col-sm-2 newslist">
-                        ><a href="newsList.html">ニュース一覧</a>
+                    <div class="news-header-right">
+                        <a href="newsList.html" class="news-list-link">
+                            <span>ニュース一覧</span>
+                            <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                        </a>
                     </div>
                 </div>
-                <table class="table table-hover">
-                    <!-- <tr>
-                        <td class="col-md-3">2024/10/07 <span style="color: red;">NEW!</span></td>
-                        <td class="col-md-9">
-                            xxxxxx                      
-                        </td>
-                    </tr>  -->
-                    <tr>
-                        <td class="col-md-3">2024/10/07 </td>
-                        <td class="col-md-9">
-                            <h5>新規取引先のお知らせ</h5>
-                            この度、当社はベース株式会社との取引を開始いたしましたのでお知らせいたします。 <br>
-                            今後とも、さらなる発展を目指して邁進していく所存です。<br>
-                            引き続きご支援賜りますようお願い申し上げます。                          
-                        </td>
-                    </tr> 
-                    <!-- <tr>
-                        <td class="col-md-3">2024/07/08</td>
-                        <td class="col-md-9">
-                            <h5>秘密保持契約（NDA）締結のお知らせ</h5>
-                            弊社はこのたび、[株式会社アイ・エス・ビー]と秘密保持契約（NDA）を締結いたしました。<br>
-                            これにより、両社間の機密情報を適切に保護しながら、より強固な協力関係を構築してまいります。
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="col-md-3">2024/06/10</td>
-                        <td class="col-md-9">
-                            <h5>秘密保持契約（NDA）締結のお知らせ</h5>
-                            弊社はこのたび、[株式会社ＣＩＪネクスト]と秘密保持契約（NDA）を締結いたしました。<br>
-                            これにより、両社間の機密情報を適切に保護しながら、より強固な協力関係を構築してまいります。
-                        </td>
-                    </tr>-->
-                    <tr>
-                        <td class="col-md-3">2024/06/01</span></td>
-                        <td class="col-md-9">
-                            当社代表電話番号が下記のとおり変更となりましたので、お知らせ申しあげます。<br>
-                            ・新電話番号：03-5829-4930<br>
-                            ・旧電話番号：03-6429-7162
-                        </td>
-                    </tr>
-                    <!-- <tr>
-                        <td class="col-md-3">2024/04/25</td>
-                        <td class="col-md-9">
-                            <h5>秘密保持契約（NDA）締結のお知らせ</h5>
-                            弊社はこのたび、[INTLOOP株式会社]と秘密保持契約（NDA）を締結いたしました。<br>
-                            これにより、両社間の機密情報を適切に保護しながら、より強固な協力関係を構築してまいります。
-                        </td>
-                    </tr> -->
-                    <tr>
-                        <td class="col-md-3">2024/03/01</td>
-                        <td class="col-md-9">
-                            労働者派遣事業許可証を取得いたしました。 
-                        </td>
-                    </tr>
-                    <!-- <tr>
-                        <td class="col-md-3">2024/01/05</td>
-                        <td class="col-md-9">
-                            株式会社アネステックと業務委託基本契約を締結のお知らせ
-                        </td>
-                    </tr>  -->
-                    <tr>
-                        <td class="col-md-3">2023/10/19</td>
-                        <td class="col-md-9">
-                            プライバシーマーク（Ｐマーク）付与認定を取得いたしました。
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="col-md-3">2023/08/28</span></td>
-                        <td class="col-md-9">
-                            当社の経営革新計画が東京都より承認されました。
-                        </td>
-                    </tr>
-                </table>
+                <div class="news-content">
+                    <div class="news-list">
+                        <div class="news-item">
+                            <div class="news-date">2024/10/07</div>
+                            <div class="news-detail">
+                                <h5 class="news-item-title">新規取引先のお知らせ</h5>
+                                <p class="news-item-text">この度、当社はベース株式会社との取引を開始いたしましたのでお知らせいたします。<br>今後とも、さらなる発展を目指して邁進していく所存です。<br>引き続きご支援賜りますようお願い申し上げます。</p>
+                            </div>
+                        </div>
+                        <div class="news-item">
+                            <div class="news-date">2024/06/01</div>
+                            <div class="news-detail">
+                                <p class="news-item-text">当社代表電話番号が下記のとおり変更となりましたので、お知らせ申しあげます。<br>・新電話番号：03-5829-4930<br>・旧電話番号：03-6429-7162</p>
+                            </div>
+                        </div>
+                        <div class="news-item">
+                            <div class="news-date">2024/03/01</div>
+                            <div class="news-detail">
+                                <p class="news-item-text">労働者派遣事業許可証を取得いたしました。</p>
+                            </div>
+                        </div>
+                        <div class="news-item">
+                            <div class="news-date">2023/10/19</div>
+                            <div class="news-detail">
+                                <p class="news-item-text">プライバシーマーク（Ｐマーク）付与認定を取得いたしました。</p>
+                            </div>
+                        </div>
+                        <div class="news-item">
+                            <div class="news-date">2023/08/28</div>
+                            <div class="news-detail">
+                                <p class="news-item-text">当社の経営革新計画が東京都より承認されました。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-        <hr>
-        <div class="row">
-            <div class="col-sm-8">
-                <h2 class="business_description">事業情報</h2>
-                <p>日本朗裕株式会社は下記のビジネス中心に事業展開しています。</p>
-                <ul>
-                    <li> ソフトウェアの設計・開発・システム保守業務</li>
-                    <li> IT技術者の派遣、請負、委託業務</li>
-                    <li> DXコンサルティング、DXサービス開発</li>
-                    <li> クラウド構築や移行サービス業務</li>
-                    <li> IOT事業業務</li>
-                    <li> ローコード開発</li>
-                </ul>
-                <p>
-                    <a class="btn btn-primary bus_description_more" href="business.html">詳しくへ &raquo;</a>
-                </p>
-            </div>
-            <div class="col-sm-4">
-                <h2 class="business_description">資料請求</h2>
-                <address><span class="glyphicon glyphicon-envelope mail-icon"></span> メール: <a href="mailto:info@langyutech.jp?subject=資料請求">info@langyutech.jp</a>
-                </address>
+
+        <!-- 事業情報・資料請求セクション -->
+        <div class="homepage-business-section">
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="business-info-card">
+                        <div class="business-info-header">
+                            <div class="business-info-icon-wrapper">
+                                <i class="fa fa-briefcase" aria-hidden="true"></i>
+                            </div>
+                            <h2 class="business-info-title">事業情報</h2>
+                        </div>
+                        <div class="business-info-content">
+                            <p class="business-info-description">日本朗裕株式会社は下記のビジネス中心に事業展開しています。</p>
+                            <ul class="business-info-list">
+                                <li><i class="fa fa-check-circle" aria-hidden="true"></i> ソフトウェアの設計・開発・システム保守業務</li>
+                                <li><i class="fa fa-check-circle" aria-hidden="true"></i> IT技術者の派遣、請負、委託業務</li>
+                                <li><i class="fa fa-check-circle" aria-hidden="true"></i> DXコンサルティング、DXサービス開発</li>
+                                <li><i class="fa fa-check-circle" aria-hidden="true"></i> クラウド構築や移行サービス業務</li>
+                                <li><i class="fa fa-check-circle" aria-hidden="true"></i> IOT事業業務</li>
+                                <li><i class="fa fa-check-circle" aria-hidden="true"></i> ローコード開発</li>
+                            </ul>
+                            <div class="business-info-action">
+                                <a class="btn btn-business-detail" href="business.html">
+                                    <span>詳しくへ</span>
+                                    <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="material-request-card">
+                        <div class="material-request-header">
+                            <div class="material-request-icon-wrapper">
+                                <i class="fa fa-file-text-o" aria-hidden="true"></i>
+                            </div>
+                            <h2 class="material-request-title">資料請求</h2>
+                        </div>
+                        <div class="material-request-content">
+                            <div class="material-request-item">
+                                <i class="fa fa-envelope-o" aria-hidden="true"></i>
+                                <div class="material-request-detail">
+                                    <span class="material-request-label">メール</span>
+                                    <a href="mailto:info@langyutech.jp?subject=資料請求" class="material-request-link">info@langyutech.jp</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-        <hr>
         <div class="row">
         </div>
     </div>

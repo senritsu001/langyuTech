@@ -23,6 +23,28 @@ $(function () {
         var myDate = new Date();
         var myYear = myDate.getFullYear();
         $("#cr_year").text(myYear);
+        
+        // 确保 pagetop 按钮使用 Unicode 箭头而不是 Glyphicon
+        var pageTop = $('#page-top');
+        if (pageTop.length > 0) {
+            var icon = pageTop.find('.icon-customize');
+            // 如果图标是旧的 Glyphicon <i> 标签，替换为 <span>▲</span>
+            if (icon.length > 0 && icon.is('i') && icon.hasClass('glyphicon')) {
+                var newIcon = $('<span class="icon-customize">▲</span>');
+                icon.replaceWith(newIcon);
+            }
+            // 如果图标不存在，创建一个
+            else if (icon.length === 0) {
+                pageTop.find('a').html('<span class="icon-customize">▲</span>');
+            }
+            // 如果图标是 span 但没有内容，添加箭头
+            else if (icon.is('span') && icon.text().trim() === '') {
+                icon.text('▲');
+            }
+        }
+        
+        // Footer加载完成后初始化pagetop按钮
+        initPageTop();
     });
     $('#business_description_more_icon').addClass("glyphicon glyphicon-chevron-down");
     $('#business_description_more_target').css('display', 'none');
@@ -41,15 +63,31 @@ $(document).on('click', '#ChangeToggle', function (e) {
     $('#navbar-close').toggleClass('hidden');
 });
 
-$(window).load(function () {
+// 初始化 pagetop 按钮的函数
+function initPageTop() {
     var pageTop = $('#page-top');
-    scroll_disaple();
-    $(window).scroll(function () {
+    if (pageTop.length > 0) {
         scroll_disaple();
-    });
-    $(document).on('click', '#page-top', function () {
-        $('html, body').animate({scrollTop: '0px'}, 600, 'swing');
-    });
+        // 确保滚动事件只绑定一次
+        $(window).off('scroll.pageTop').on('scroll.pageTop', function () {
+            scroll_disaple();
+        });
+        // 确保点击事件只绑定一次
+        pageTop.off('click.pageTop').on('click.pageTop', function () {
+            $('html, body').animate({scrollTop: '0px'}, 600, 'swing');
+        });
+    }
+}
+
+// 使用 $(document).ready() 和 $(window).on('load') 确保在所有情况下都能正确初始化
+$(document).ready(function () {
+    // 尝试初始化 pagetop 按钮（如果footer已经加载）
+    initPageTop();
+});
+
+// 也保留 window.load 以确保在动态加载的内容完成后也能初始化
+$(window).on('load', function () {
+    initPageTop();
 });
 
 $(window).load(function () {
@@ -108,12 +146,16 @@ $(window).load(function () {
 
 function scroll_disaple() {
     var pageTop = $('#page-top');
-    if (300 < $(this).scrollTop()) {
+    if (pageTop.length === 0) {
+        return; // 如果按钮不存在，直接返回
+    }
+    var scrollTop = $(window).scrollTop() || $(document).scrollTop() || 0;
+    if (scrollTop > 300) {
         pageTop.removeClass("page_top_hide").addClass("page_top_show");
-        pageTop.fadeIn();
+        pageTop.fadeIn(300);
     } else {
         pageTop.removeClass("page_top_show").addClass("page_top_hide");
-        pageTop.fadeOut();
+        pageTop.fadeOut(300);
     }
 }
 

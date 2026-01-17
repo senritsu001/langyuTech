@@ -13,6 +13,7 @@
     <link rel="apple-touch-icon-precomposed" href="images/logo/langyuTech.png">
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <!-- Custom CSS -->
     <link href="css/business-frontpage.css" rel="stylesheet">
     <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -26,7 +27,7 @@
 <body>
     <div id="ty_header_news"></div>
     <div id="header_image">
-        <header class="business-header-company business-header-small visible-xs-block visible-sm-block">
+        <header class="business-header-company business-header-small d-block d-md-none">
             <div class="container">
                 <div class="row">
                     <div class="col-lg-12">
@@ -40,7 +41,7 @@
                 </div>
             </div>
         </header>
-        <header class="business-header-company business-header-large visible-md-block visible-lg-block">
+        <header class="business-header-company business-header-large d-none d-md-block">
             <div class="container">
                 <div class="row">
                     <div class="col-lg-12">
@@ -57,12 +58,20 @@
     </div>
     <!-- Page Content -->
     <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <h2 class="business_description">企業情報</h2>
-                <h4>日本朗裕 の企業情報をご覧いただけます。</h4>
-                <div>
-                    <table class="table table-bordered">
+        <!-- 企業情報セクション -->
+        <div class="company-info-section">
+            <div class="company-info-card">
+                <div class="company-info-header">
+                    <div class="company-info-icon-wrapper">
+                        <i class="fa fa-building" aria-hidden="true"></i>
+                    </div>
+                    <h2 class="company-info-title">企業情報</h2>
+                </div>
+                <div class="company-info-subtitle">
+                    <p>日本朗裕の企業情報をご覧いただけます。</p>
+                </div>
+                <div class="company-info-content">
+                    <table class="table company-info-table">
                         <tbody>
                             <tr>
                                 <th style="width: 22%">会社名</th>
@@ -160,16 +169,16 @@
                             <tr>
                                 <th>主要取引先</br>（順不同）</th>
                                 <td>
-                                    <!-- <h5>プラス株式会社</h5> -->
-                                    <h5>日本海隆株式会社</h5>
-                                    <h5>株式会社ハイロン・テクノロジー</h5>
-                                    <h5>株式会社 Beyondsoft Japan</h5>
-                                    <h5>ベース株式会社</h5>
-                                    <h5>株式会社COC</h5>
-                                    <h5>大宇宙ジャパン株式会社</h5>
-                                    <h5>イーテクノロジー株式会社</h5>
-                                    <h5>株式会社シーエーシー（CAC）</h5>
-                                    <h5>株式会社アネステック</h5>
+                                    <!-- <p>プラス株式会社</p> -->
+                                    <p>日本海隆株式会社</p>
+                                    <p>株式会社ハイロン・テクノロジー</p>
+                                    <p>株式会社 Beyondsoft Japan</p>
+                                    <p>ベース株式会社</p>
+                                    <p>株式会社COC</p>
+                                    <p>大宇宙ジャパン株式会社</p>
+                                    <p>イーテクノロジー株式会社</p>
+                                    <p>株式会社シーエーシー（CAC）</p>
+                                    <p>株式会社アネステック</p>
                                 </td>
                             </tr>
                             <tr>
@@ -201,71 +210,79 @@
                 </div>
             </div>
         </div>
-        <div class="row">
-            <div class="col-sm-12">
-                <h2 class="business_description">沿革</h2>
-                <table class="table table-bordered">
-                    <tr>
-                        <th style="width: 22%">2021年07月</th>
-                        <td>
-                            日本朗裕株式会社（LYT）設立
-                        </td>
-                    </tr>
-                    <tr>
-                        <th>2022年05月</th>
-                        <td>
-                            東京都千代田区へ移転
-                        </td>
-                    </tr>
-                    <!-- <tr>
-                        <th>2023年05月</th>
-                        <td>
-                            株式会社シーエーシー（CAC）と取引開始
-                        </td>
-                    </tr> -->
-                    <tr>
-                        <th>2023年07月</th>
-                        <td >
-                            資本金を2000万に増資
-                        </td>
-                    </tr>
-                    <!-- <tr>
-                        <th>2023年09月</th>
-                        <td>
-                            プライバシーマークの認定取得
-                        </td>
-                    </tr> -->
-                    <tr>
-                        <th>2024年03月</th>
-                        <td>
-                            労働者派遣事業許可証取得
-                        </td>
-                    </tr>
-                </table>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-lg-12">
-                <h2 class="business_description">組織図</h2>
-                <div>
-                    <img class="img-rounded img-responsive img-center" src="images/companyOrganization.png" alt="" width="" height="">
+        <!-- 沿革セクション -->
+        <div class="company-history-section">
+            <div class="company-history-card">
+                <div class="company-history-header">
+                    <div class="company-history-icon-wrapper">
+                        <i class="fa fa-history" aria-hidden="true"></i>
+                    </div>
+                    <h2 class="company-history-title">沿革</h2>
+                </div>
+                <div class="company-history-content">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-date">2021年07月</div>
+                            <div class="timeline-content">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-text">日本朗裕株式会社（LYT）設立</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2022年05月</div>
+                            <div class="timeline-content">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-text">東京都千代田区へ移転</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2023年07月</div>
+                            <div class="timeline-content">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-text">資本金を2000万に増資</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2024年03月</div>
+                            <div class="timeline-content">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-text">労働者派遣事業許可証取得</div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
-        <!-- <div class="row">
-            <div class="col-lg-12">
-                <h2 class="business_description">中国・組織図</h2>
-                <div>
-                    <img class="img-rounded img-responsive img-center" src="images/companyOrganization_china.png" alt="" width="" height="">
+
+        <!-- 組織図セクション -->
+        <div class="company-organization-section">
+            <div class="company-organization-card">
+                <div class="company-organization-header">
+                    <div class="company-organization-icon-wrapper">
+                        <i class="fa fa-sitemap" aria-hidden="true"></i>
+                    </div>
+                    <h2 class="company-organization-title">組織図</h2>
+                </div>
+                <div class="company-organization-content">
+                    <div class="organization-image-wrapper">
+                        <img class="organization-image" src="images/companyOrganization.png" alt="組織図">
+                    </div>
                 </div>
             </div>
-        </div> -->
-        <div class="row">
-            <div class="col-lg-12" style="margin: 10px 0 100px 0">
-                <h2 class="business_description">アライアンスパートナー</h2>
-                <div>
-                    <h3 >中国</h4>
-                    <table class="table table-bordered">
+        </div>
+
+        <!-- アライアンスパートナーセクション -->
+        <div class="company-partner-section">
+            <div class="company-partner-card">
+                <div class="company-partner-header">
+                    <div class="company-partner-icon-wrapper">
+                        <i class="fa fa-handshake-o" aria-hidden="true"></i>
+                    </div>
+                    <h2 class="company-partner-title">アライアンスパートナー</h2>
+                </div>
+                <div class="company-partner-content">
+                    <h3 class="partner-region-title">中国</h3>
+                    <table class="table company-partner-table">
                         <tr>
                             <th style="width: 22%">上海</th>
                             <td>上海朗裕科技有限公司</td>

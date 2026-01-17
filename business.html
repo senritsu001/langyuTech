@@ -13,6 +13,7 @@
     <link rel="apple-touch-icon-precomposed" href="images/logo/langyuTech.png">
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <!-- Custom CSS -->
     <link href="css/business-frontpage.css" rel="stylesheet">
     <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -26,7 +27,7 @@
 <body>
 <div id="ty_header_news"></div>
 <div id="header_image">
-    <header class="business-header-business business-header-small visible-xs-block visible-sm-block">
+    <header class="business-header-business business-header-small d-block d-md-none">
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
@@ -41,7 +42,7 @@
             </div>
         </div>
     </header>
-    <header class="business-header-business business-header-large visible-md-block visible-lg-block">
+    <header class="business-header-business business-header-large d-none d-md-block">
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
@@ -58,213 +59,299 @@
     </header>
 </div>
 <div class="container">
-    <hr>
-    <div class="row business-row">
-        <div class="col-sm-8">
-            <h2 class="business_description">ソリューション・サービス情報</h2>
-            <p>
-                日本朗裕株式会社は下記のビジネス中心に事業展開しています。
-            </p>
-        </div>
-    </div>
-    <!-- /.row -->
-    <hr>
-    <div class="row business-row animated bounceInRight">
-        <div class="col-md-7">
-            <h2 class="business_description">受託開発サービス・システム保守</h2>
-            <p>日本朗裕株式会社は、お客様のデータ情報を丁寧に扱い、いつも安心、安全なソフトウェアの設計から実装運用まで提供いたします。
-                <br>また、お客様の多様な開発ニーズにお応えするため、常に最新の技術やシステム開発言語に対応できる要員体制を整え、 高い技術力にてコストパフォーマンスに優れた高品質のシステム開発を行います。
-            </p>
-            <a href="#entrusted_development_achievement" class="business_description_more"
-               onclick="block_toggle('business_description_more_target', 'business_description_more_icon')">MORE<span
-                    id="business_description_more_icon" class="icon_left" aria-hidden="true"></span></a>
-        </div>
-        <div id="entrusted_development_achievement" class="col-md-5">
-            <img class="img-rounded img-responsive img-center" src="images/buildsoft.jpg" alt="" width="280px"
-                 height="220px">
-        </div>
-        <div class="col-md-12 business_table">
-            <div id="business_description_more_target" class="table-responsive">
-                <table class="table table-bordered table-hover">
-                    <thead>
-                    <tr>
-                        <td class="col-md-1">
-                            <p>No.</p>
-                        </td>
-                        <td class="col-md-5">
-                            <p align="center"><strong>システム名／概要</strong></p>
-                        </td>
-                        <td class="col-md-3">
-                            <p align="center"><strong>担当範囲</strong></p>
-                        </td>
-                        <td class="col-md-3">
-                            <p align="center"><strong>使用技術</strong></p>
-                        </td>
-                    </tr>
-                    </thead>
-                    <tbody>
-                    <tr>
-                        <td>
-                            <p>1</p>
-                        </td>
-                        <td>
-                            <p>損保界向パッケージカスタマイズ作業損保界向けの自動車パッケージである。<br>
-                               顧客のニーズに合わせて一部機能のアドオン・カスタマイズを行った。</p>
-                        </td>
-                        <td>
-                            <p>一括請負（6MM）</p>
-                        </td>
-                        <td>
-                            Java8、SparkJava、AWS(EC2)、MySQL、CSV帳票
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <p>2</p>
-                        </td>
-                        <td>
-                            <p>証券<br>
-                               次期リテール証券のバックオフィス業務をサポートする共同利用型システム刷新</p>
-                        </td>
-                        <td>
-                            <p>基本設計～本番リリース
-                            </br>SES 現場常駐
-                            </p>
-                        </td>
-                        <td>
-                            Java11、Ow+、Postgresql、千手、Linux、Shellなど
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <p>3</p>
-                        </td>
-                        <td>
-                            <p>流通DX<br>
-                               大手スーパーにWindows10対応に伴う基盤更改、アプリ基盤モジュールを新基盤向け対応</p>
-                        </td>
-                        <td>
-                            <p>調査、開発～連結テスト、リリース
-                            </br>SES 現場常駐
-                            </p>
-                        </td>
-                        <td>
-                            Java8、お客様独自FW、アジュール(RHEL)、oracle12c
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <p>4</p>
-                        </td>
-                        <td>
-                            <p>流通DX<br>
-                                大手コンビニエンスストアに次期取引先WEB化対応
-                            </p>
-                        </td>
-                        <td>
-                            <p>基本設計～本番リリース
-                            </br>SES 現場常駐
-                            </p>
-                        </td>
-  
-                        <td>
-                            Java11、Springboot、GCP（Googleクラウド）、Spanner、Postgresql
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <p>5</p>
-                        </td>
-                        <td>
-                            <p>保険<br>
-                                火災保険にペット保険追加対応</p>
-                        </td>
-                        <td>
-                            <p>連結テスト～本番リリース
-                            </br>SES 現場常駐
-                            </p>
-                        </td>
-                        <td>
-                            VB、Cobol、Oracle、Shell、千手など
-                        </td>
-                    </tr>
-                    </tbody>
-                </table>
+    <!-- ソリューション・サービス紹介セクション -->
+    <div class="business-intro-section">
+        <div class="business-intro-card">
+            <div class="intro-header">
+                <div class="intro-icon-wrapper">
+                    <i class="fa fa-cogs" aria-hidden="true"></i>
+                </div>
+                <h2 class="intro-title">ソリューション・サービス情報</h2>
+            </div>
+            <div class="intro-content">
+                <p class="intro-description">日本朗裕株式会社は下記のビジネス中心に事業展開しています。</p>
             </div>
         </div>
     </div>
-    <hr>
-    <div class="row business-row">
-        <div class="col-md-7 col-md-push-5">
-            <h2 class="business_description">人材提供</h2>
-            <p>お客様へのアーアールティー意識が高い技術者をお客様現地で高い品質のソフトウェアを開発いたします。
-                <br> プロジェクトの企画、設計の上流工程から運用、保守の工程にいたるまで、お客様のニーズに合わせた人材支援によるIT エンジニアリングサービスを提供しています。
-            </p>
+
+    <!-- サービスカードセクション -->
+    <div class="business-services-section">
+        
+        <!-- サービスカード1: 受託開発サービス・システム保守 -->
+        <div class="service-card">
+            <div class="service-card-inner">
+                <div class="row">
+                    <div class="col-md-7">
+                        <div class="service-content">
+                            <div class="service-header">
+                                <div class="service-icon-wrapper">
+                                    <i class="fa fa-code" aria-hidden="true"></i>
+                                </div>
+                                <h2 class="service-title">受託開発サービス・システム保守</h2>
+                            </div>
+                            <div class="service-body">
+                                <p class="service-description">
+                                    日本朗裕株式会社は、お客様のデータ情報を丁寧に扱い、いつも安心、安全なソフトウェアの設計から実装運用まで提供いたします。
+                                </p>
+                                <p class="service-description">
+                                    また、お客様の多様な開発ニーズにお応えするため、常に最新の技術やシステム開発言語に対応できる要員体制を整え、高い技術力にてコストパフォーマンスに優れた高品質のシステム開発を行います。
+                                </p>
+                                <a href="#service1-detail" class="service-more-btn" onclick="block_toggle('business_description_more_target', 'business_description_more_icon')">
+                                    <span>MORE</span>
+                                    <i id="business_description_more_icon" class="fa fa-chevron-down" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="service-image-wrapper" id="entrusted_development_achievement">
+                            <img class="service-image" src="images/buildsoft.jpg" alt="受託開発サービス">
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div id="business_description_more_target" class="service-detail-table">
+                            <div class="table-responsive">
+                                <table class="table service-table">
+                                    <thead>
+                                    <tr>
+                                        <th class="col-md-1">No.</th>
+                                        <th class="col-md-5">システム名／概要</th>
+                                        <th class="col-md-3">担当範囲</th>
+                                        <th class="col-md-3">使用技術</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>損保界向パッケージカスタマイズ作業損保界向けの自動車パッケージである。<br>顧客のニーズに合わせて一部機能のアドオン・カスタマイズを行った。</td>
+                                        <td>一括請負（6MM）</td>
+                                        <td>Java8、SparkJava、AWS(EC2)、MySQL、CSV帳票</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td>証券<br>次期リテール証券のバックオフィス業務をサポートする共同利用型システム刷新</td>
+                                        <td>基本設計～本番リリース<br>SES 現場常駐</td>
+                                        <td>Java11、Ow+、Postgresql、千手、Linux、Shellなど</td>
+                                    </tr>
+                                    <tr>
+                                        <td>3</td>
+                                        <td>流通DX<br>大手スーパーにWindows10対応に伴う基盤更改、アプリ基盤モジュールを新基盤向け対応</td>
+                                        <td>調査、開発～連結テスト、リリース<br>SES 現場常駐</td>
+                                        <td>Java8、お客様独自FW、アジュール(RHEL)、oracle12c</td>
+                                    </tr>
+                                    <tr>
+                                        <td>4</td>
+                                        <td>流通DX<br>大手コンビニエンスストアに次期取引先WEB化対応</td>
+                                        <td>基本設計～本番リリース<br>SES 現場常駐</td>
+                                        <td>Java11、Springboot、GCP（Googleクラウド）、Spanner、Postgresql</td>
+                                    </tr>
+                                    <tr>
+                                        <td>5</td>
+                                        <td>保険<br>火災保険にペット保険追加対応</td>
+                                        <td>連結テスト～本番リリース<br>SES 現場常駐</td>
+                                        <td>VB、Cobol、Oracle、Shell、千手など</td>
+                                    </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="col-md-5 col-md-pull-7">
-            <img class="img-rounded img-responsive img-center" src="images/hm.jpg" alt="" width="280px" height="220px">
+
+        <!-- サービスカード2: 人材提供 -->
+        <div class="service-card service-card-reverse">
+            <div class="service-card-inner">
+                <div class="row">
+                    <div class="col-md-5">
+                        <div class="service-image-wrapper">
+                            <img class="service-image" src="images/hm.jpg" alt="人材提供">
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="service-content">
+                            <div class="service-header">
+                                <div class="service-icon-wrapper service-icon-people">
+                                    <i class="fa fa-users" aria-hidden="true"></i>
+                                </div>
+                                <h2 class="service-title">人材提供</h2>
+                            </div>
+                            <div class="service-body">
+                                <p class="service-description">
+                                    お客様へのアーアールティー意識が高い技術者をお客様現地で高い品質のソフトウェアを開発いたします。
+                                </p>
+                                <p class="service-description">
+                                    プロジェクトの企画、設計の上流工程から運用、保守の工程にいたるまで、お客様のニーズに合わせた人材支援によるITエンジニアリングサービスを提供しています。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
+
+        <!-- サービスカード3: DXコンサルティング・ソリューション -->
+        <div class="service-card">
+            <div class="service-card-inner">
+                <div class="row">
+                    <div class="col-md-7">
+                        <div class="service-content">
+                            <div class="service-header">
+                                <div class="service-icon-wrapper service-icon-dx">
+                                    <i class="fa fa-lightbulb-o" aria-hidden="true"></i>
+                                </div>
+                                <h2 class="service-title">DXコンサルティング・ソリューション</h2>
+                            </div>
+                            <div class="service-body">
+                                <p class="service-description">
+                                    DX（デジタルトランスフォーメーション）とはデジタル技術で業務プロセスを変革し、新たなビジネスモデルを創造する。
+                                </p>
+                                <p class="service-description">
+                                    日本朗裕では、ベンダーフリーの立場でお客さまに最適なソリューションを提案いたします。サービスの販売を中心としたものではなく、ソリューション導入の事前検証から、サービス導入後の継続的な改善計画による運用着手を提案するものです。
+                                </p>
+                                <p class="service-description">
+                                    導入したサービスの運用担当者向けトレーニングも実施しており、コンサルタントは多くの導入経験を有したメンバが担当いたします。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="service-image-wrapper">
+                            <img class="service-image" src="images/support.jpg" alt="DXコンサルティング">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- サービスカード4: クラウド構築や移行サービス -->
+        <div class="service-card service-card-reverse">
+            <div class="service-card-inner">
+                <div class="row">
+                    <div class="col-md-5">
+                        <div class="service-image-wrapper">
+                            <img class="service-image" src="images/cloud.jpg" alt="クラウドサービス">
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="service-content">
+                            <div class="service-header">
+                                <div class="service-icon-wrapper service-icon-cloud">
+                                    <i class="fa fa-cloud" aria-hidden="true"></i>
+                                </div>
+                                <h2 class="service-title">クラウド構築や移行サービス</h2>
+                            </div>
+                            <div class="service-body">
+                                <p class="service-description">
+                                    お客様へのアーアールティー意識がご利用中のシステムをクラウドへの移行したい方やクラウドからクラウドへ移行(マイグレーション)にお悩みの方に、検証から本番導入までの企画・システム設計・運用保守までをマネージドサービスで提供いたします。
+                                </p>
+                                <p class="service-description">
+                                    クラウドの選定から代金代行まで一括提案します。次世代のハイブリッドクラウドソリューション事業、AWS・azure・GCPなど
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- サービスカード5: IOT事業 -->
+        <div class="service-card">
+            <div class="service-card-inner">
+                <div class="row">
+                    <div class="col-md-7">
+                        <div class="service-content">
+                            <div class="service-header">
+                                <div class="service-icon-wrapper service-icon-iot">
+                                    <i class="fa fa-wifi" aria-hidden="true"></i>
+                                </div>
+                                <h2 class="service-title">IOT事業</h2>
+                            </div>
+                            <div class="service-body">
+                                <p class="service-description">
+                                    『IoT（Internet of Things）』という言葉から直接的に想像される技術やサービスは、ものをネットワークでつなぐことで、人の手をかけることなく直接データ収集やアップロードができるようになり、業務効率改善のソリューションを提案できます。
+                                </p>
+                                <p class="service-description">
+                                    家や現場など固定的な場所ではなくで、MOVNで移動中ものでもネットワークにリアルタイムでデータを確認できるソリューション低価格で提供します。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="service-image-wrapper">
+                            <img class="service-image" src="images/iot.jpg" alt="IOT事業">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- サービスカード6: ローコード -->
+        <div class="service-card service-card-reverse">
+            <div class="service-card-inner">
+                <div class="row">
+                    <div class="col-md-5">
+                        <div class="service-image-wrapper">
+                            <img class="service-image" src="images/lowCodeMendix.png" alt="ローコード">
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="service-content">
+                            <div class="service-header">
+                                <div class="service-icon-wrapper service-icon-lowcode">
+                                    <i class="fa fa-code-fork" aria-hidden="true"></i>
+                                </div>
+                                <h2 class="service-title">ローコード</h2>
+                            </div>
+                            <div class="service-body">
+                                <p class="service-description">
+                                    当社はMendixの専門知識を駆使し、お客様のDX内製化にお手伝いいたします。
+                                </p>
+                                <p class="service-description">
+                                    Mendixの強力なローコードプラットフォームを活用することで、迅速なアプリケーション開発とビジネス変革を実現します。柔軟なカスタマイズ、システム統合、セキュリティ対策に加え、豊富な経験に裏打ちされた専門チームが、お客様の成功をサポートいたします。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- サービスカード7: AIツール開発 -->
+        <div class="service-card">
+            <div class="service-card-inner">
+                <div class="row">
+                    <div class="col-md-7">
+                        <div class="service-content">
+                            <div class="service-header">
+                                <div class="service-icon-wrapper service-icon-ai">
+                                    <i class="fa fa-cogs" aria-hidden="true"></i>
+                                </div>
+                                <h2 class="service-title">AIツール開発</h2>
+                            </div>
+                            <div class="service-body">
+                                <p class="service-description">
+                                    人工知能（AI）技術を活用したツール開発サービスを提供いたします。機械学習、自然言語処理、画像認識、音声認識など、最新のAI技術を駆使して、お客様の業務効率化や新たな価値創造をサポートいたします。
+                                </p>
+                                <p class="service-description">
+                                    データ分析、予測モデル構築、チャットボット開発、AI自動化システムなど、お客様のニーズに合わせたカスタムAIソリューションを提供します。豊富な実績と専門知識を持つチームが、お客様のビジネスに最適なAIツール開発をお手伝いいたします。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="service-image-wrapper">
+                            <img class="service-image" src="images/ai.svg" alt="AIツール開発">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
     </div>
-    <hr>
-    <div class="row business-row">
-        <div class="col-md-7">
-            <h2 class="business_description">DXコンサルティング・ソリューション</h2>
-            <p>DX（デジタルトランスフォーメーション）とはデジタル技術で業務プロセスを変革し、新たなビジネスモデルを創造する。
-            </br>日本朗裕では、ベンダーフリーの立場でお客さまに最適なソリューションを提案いたします。
-                サービスの販売を中心としたものではなく、ソリューション導入の事前検証から、サービス導入後の継続的な改善計画による運用着手を提案するものです。
-                導入したサービスの運用担当者向けトレーニングも実施しており、コンサルタントは多くの導入経験を有したメンバが担当いたします。
-                
-            </p>
-        </div>
-        <div class="col-md-5">
-            <img class="img-rounded img-responsive img-center" src="images/support.jpg" alt="" width="280px"
-                 height="220px">
-        </div>
-    </div>
-    <hr>
-    <div class="row business-row">
-        <br>
-        <div class="col-md-7 col-md-push-5">
-            <h2 class="business_description">クラウド構築や移行サービス</h2>
-            <p>お客様へのアーアールティー意識がご利用中のシステムをクラウドへの移行したい方やクラウドからクラウドへ移行(マイグレーション)にお悩みの方に、
-                検証から本番導入までの企画・システム設計・運用保守までをマネージドサービスで提供いたします。
-                クラウドの選定から代金代行まで一括提案します。次世代のハイブリッドクラウドソリューション事業、AWS・azure・GCPなど
-            </p>
-        </div>
-        <div class="col-md-5 col-md-pull-7">
-            <img class="img-rounded img-responsive img-center" src="images/cloud.jpg" alt="" width="280px"
-                 height="220px">
-        </div>
-    </div>
-    <hr>
-    <div class="row business-row">
-        <div class="col-md-7">
-            <h2 class="business_description"> IOT事業</h2>
-            <p>『IoT（Internet of
-                Things）』という言葉から直接的に想像される技術やサービスは、ものをネットワークでつなぐことで、人の手をかけることなく直接データ収集やアップロードができるようになり、業務効率改善のソリューションを提案できます。家や現場など固定的な場所ではなくで、MOVNで移動中ものでもネットワークにリアルタイムでデータを確認できるソリューション低価格で提供します。
-            </p>
-        </div>
-        <div class="col-md-5">
-            <img class="img-rounded img-responsive img-center" src="images/iot.jpg" alt="" width="280px" height="220px">
-        </div>
-    </div>
-    <hr>
-    <div class="row business-row">
-        <br>
-        <div class="col-md-7 col-md-push-5">
-            <h2 class="business_description">ローコード</h2>
-            <p>当社はMendixの専門知識を駆使し、お客様のDX内製化にお手伝いいたします。
-                Mendixの強力なローコードプラットフォームを活用することで、迅速なアプリケーション開発とビジネス変革を実現します。
-                柔軟なカスタマイズ、システム統合、セキュリティ対策に加え、豊富な経験に裏打ちされた専門チームが、お客様の成功をサポートいたします。
-            </p>
-        </div>
-        <div class="col-md-5 col-md-pull-7">
-            <img class="img-rounded img-responsive img-center" src="images/lowCodeMendix.png" alt="" width="280px"
-                 height="220px">
-        </div>
-    </div>
-    <hr>
-    <br>
 </div>
 <!-- /.container -->
 <div id="ty_footer"></div>

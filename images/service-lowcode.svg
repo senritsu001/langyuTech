@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="lowcodeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+    </linearGradient>
+    <filter id="lowcodeShadow">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+      <feOffset dx="0" dy="2" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#lowcodeGrad)"/>
+  <g fill="white" opacity="0.95" filter="url(#lowcodeShadow)">
+    <!-- Visual blocks representing low-code -->
+    <rect x="200" y="200" width="120" height="100" rx="10" fill="white" opacity="0.4" stroke="white" stroke-width="3"/>
+    <rect x="220" y="220" width="80" height="15" rx="3" fill="white"/>
+    <rect x="220" y="245" width="80" height="15" rx="3" fill="white"/>
+    <rect x="220" y="270" width="80" height="15" rx="3" fill="white"/>
+    
+    <rect x="360" y="200" width="120" height="100" rx="10" fill="white" opacity="0.5" stroke="white" stroke-width="3"/>
+    <rect x="380" y="220" width="80" height="15" rx="3" fill="white"/>
+    <rect x="380" y="245" width="80" height="15" rx="3" fill="white"/>
+    <rect x="380" y="270" width="80" height="15" rx="3" fill="white"/>
+    
+    <rect x="520" y="200" width="120" height="100" rx="10" fill="white" opacity="0.4" stroke="white" stroke-width="3"/>
+    <rect x="540" y="220" width="80" height="15" rx="3" fill="white"/>
+    <rect x="540" y="245" width="80" height="15" rx="3" fill="white"/>
+    <rect x="540" y="270" width="80" height="15" rx="3" fill="white"/>
+    
+    <!-- Connection lines -->
+    <line x1="320" y1="250" x2="360" y2="250" stroke="white" stroke-width="6" opacity="0.6" stroke-linecap="round"/>
+    <line x1="480" y1="250" x2="520" y2="250" stroke="white" stroke-width="6" opacity="0.6" stroke-linecap="round"/>
+    
+    <!-- Drag and drop icon -->
+    <circle cx="400" cy="400" r="50" fill="white" opacity="0.3" stroke="white" stroke-width="4"/>
+    <path d="M 370 400 L 400 370 L 430 400 M 400 370 L 400 430" stroke="white" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Decorative elements -->
+    <circle cx="120" cy="120" r="3" fill="white" opacity="0.6"/>
+    <circle cx="680" cy="480" r="3" fill="white" opacity="0.6"/>
+  </g>
+</svg>

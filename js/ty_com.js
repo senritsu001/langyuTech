@@ -1,3 +1,126 @@
+// 全局函数：打开移动端菜单（使用原生 JS，不依赖 jQuery）
+function openMobileMenu() {
+    var modal = document.getElementById('menuModal');
+    
+    if (!modal) {
+        setTimeout(function() {
+            modal = document.getElementById('menuModal');
+            if (modal) {
+                openMobileMenu();
+            }
+        }, 200);
+        return false;
+    }
+    
+    // 移除 fade class，添加 in class
+    modal.classList.remove('fade');
+    modal.classList.add('in');
+    
+    // 使用原生 JS 设置样式
+    modal.style.display = 'block';
+    modal.style.zIndex = '1050';
+    modal.style.paddingRight = '0px';
+    modal.style.visibility = 'visible';
+    modal.style.opacity = '1';
+    modal.style.position = 'fixed';
+    modal.style.top = '0';
+    modal.style.left = '0';
+    modal.style.right = '0';
+    modal.style.bottom = '0';
+    
+    // body 添加 modal-open class
+    document.body.classList.add('modal-open');
+    document.body.style.paddingRight = '0px';
+    
+    // 移除旧的 backdrop
+    var oldBackdrop = document.querySelector('.modal-backdrop');
+    if (oldBackdrop) {
+        oldBackdrop.remove();
+    }
+    
+    // 添加新的 backdrop
+    var backdrop = document.createElement('div');
+    backdrop.className = 'modal-backdrop fade in';
+    backdrop.style.cssText = 'z-index: 1040; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.5);';
+    backdrop.onclick = closeMobileMenu; // 点击背景也关闭
+    document.body.appendChild(backdrop);
+    
+    // 确保 modal-dialog 和 modal-content 也显示
+    var dialog = modal.querySelector('.modal-dialog');
+    if (dialog) {
+        dialog.style.display = 'block';
+        dialog.style.visibility = 'visible';
+        dialog.style.opacity = '1';
+    }
+    
+    var content = modal.querySelector('.modal-content');
+    if (content) {
+        content.style.display = 'block';
+        content.style.visibility = 'visible';
+        content.style.opacity = '1';
+    }
+    
+    // 如果 jQuery 可用，也尝试使用 Bootstrap modal（双重保险）
+    if (typeof jQuery !== 'undefined' && typeof jQuery.fn.modal !== 'undefined') {
+        try {
+            jQuery(modal).modal('show');
+        } catch(e) {
+            // 忽略错误
+        }
+    }
+    
+    return false;
+}
+
+// 全局函数：关闭移动端菜单（丝滑动画）
+function closeMobileMenu() {
+    var modal = document.getElementById('menuModal');
+    
+    if (!modal) {
+        return false;
+    }
+    
+    // 先添加 fade class，然后移除 in class（触发淡出动画）
+    modal.classList.add('fade');
+    modal.style.transition = 'opacity 0.3s ease-out';
+    modal.style.opacity = '0';
+    
+    // 同时淡出 backdrop
+    var backdrop = document.querySelector('.modal-backdrop');
+    if (backdrop) {
+        backdrop.style.transition = 'opacity 0.3s ease-out';
+        backdrop.style.opacity = '0';
+    }
+    
+    // 等待动画完成后隐藏
+    setTimeout(function() {
+        modal.classList.remove('in');
+        modal.style.display = 'none';
+        modal.style.visibility = 'hidden';
+        modal.style.opacity = '0';
+        
+        // body 移除 modal-open class
+        document.body.classList.remove('modal-open');
+        document.body.style.paddingRight = '';
+        
+        // 移除 backdrop
+        if (backdrop) {
+            backdrop.remove();
+        }
+    }, 300);
+    
+    // 如果 jQuery 可用，也尝试使用 Bootstrap modal
+    if (typeof jQuery !== 'undefined' && typeof jQuery.fn.modal !== 'undefined') {
+        try {
+            jQuery(modal).modal('hide');
+        } catch(e) {
+            // 忽略错误
+        }
+    }
+    
+    return false;
+}
+
 // $('#inquireForm').load(function(){
 //     console.log("11111111111111111");
 //     setTimeout(function() {
@@ -144,6 +267,94 @@ $(window).load(function () {
 
 });
 
+// 确保logo在页面加载时显示
+function ensureLogoDisplay() {
+    // 强制显示logo
+    var $logo = $('.head-logo, .navbar-brand');
+    var $logoImg = $('.head-logo img, .navbar-brand img');
+    
+    if ($logo.length > 0) {
+        $logo.css({
+            'display': 'flex',
+            'visibility': 'visible',
+            'opacity': '1'
+        });
+    }
+    
+    if ($logoImg.length > 0) {
+        $logoImg.css({
+            'display': 'block',
+            'visibility': 'visible',
+            'opacity': '1'
+        });
+        
+        // 如果图片加载失败，显示文字fallback
+        $logoImg.on('error', function() {
+            var $this = $(this);
+            if (!$this.closest('.head-logo').find('.logo-text').length) {
+                $this.closest('.head-logo').append('<span class="logo-text" style="color: #004196; font-size: 22px; font-weight: bold;">LYT</span>');
+            }
+        });
+    }
+}
+
+// 页面加载完成后确保logo显示
+$(document).ready(function() {
+    ensureLogoDisplay();
+    
+    // 延迟再次检查，确保CSS已加载
+    setTimeout(function() {
+        ensureLogoDisplay();
+    }, 100);
+    
+    // 图片加载完成后再次检查
+    $(window).on('load', function() {
+        ensureLogoDisplay();
+    });
+});
+
+// 原生JavaScript版本（不依赖jQuery）
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function() {
+        ensureLogoDisplayNative();
+    });
+} else {
+    ensureLogoDisplayNative();
+}
+
+window.addEventListener('load', function() {
+    ensureLogoDisplayNative();
+});
+
+function ensureLogoDisplayNative() {
+    var logos = document.querySelectorAll('.head-logo, .navbar-brand');
+    var logoImgs = document.querySelectorAll('.head-logo img, .navbar-brand img');
+    
+    logos.forEach(function(logo) {
+        logo.style.display = 'flex';
+        logo.style.visibility = 'visible';
+        logo.style.opacity = '1';
+    });
+    
+    logoImgs.forEach(function(img) {
+        img.style.display = 'block';
+        img.style.visibility = 'visible';
+        img.style.opacity = '1';
+        
+        // 图片加载失败时的处理
+        img.onerror = function() {
+            var logoContainer = this.closest('.head-logo, .navbar-brand');
+            if (logoContainer && !logoContainer.querySelector('.logo-text')) {
+                var textSpan = document.createElement('span');
+                textSpan.className = 'logo-text';
+                textSpan.style.cssText = 'color: #004196; font-size: 22px; font-weight: bold;';
+                textSpan.textContent = 'LYT';
+                logoContainer.appendChild(textSpan);
+            }
+        };
+    });
+}
+
 function scroll_disaple() {
     var pageTop = $('#page-top');
     if (pageTop.length === 0) {
@@ -196,3 +407,28 @@ function block_toggle(target, active_icon) {
     $("#" + target).fadeToggle(800);
     $("#" + active_icon).toggleClass("glyphicon glyphicon-chevron-down").toggleClass("glyphicon glyphicon-chevron-up");
 }
+
+// 修复移动端菜单：每次打开时重置菜单项动画
+$(document).on('show.bs.modal', '#menuModal', function () {
+    // 重置菜单项的动画状态
+    var menuItems = $('#menuModal .modal-body .navbar-nav li, #menuModal .modal-body .navbar-right-custom li');
+    menuItems.css({
+        'opacity': '0',
+        'animation': 'none'
+    });
+    
+    // 强制重新渲染，然后重新触发动画
+    setTimeout(function() {
+        menuItems.css('animation', '');
+    }, 10);
+});
+
+// 确保Modal关闭时清理状态
+$(document).on('hidden.bs.modal', '#menuModal', function () {
+    // 重置菜单项状态，为下次打开做准备
+    var menuItems = $('#menuModal .modal-body .navbar-nav li, #menuModal .modal-body .navbar-right-custom li');
+    menuItems.css({
+        'opacity': '0',
+        'animation': 'none'
+    });
+});

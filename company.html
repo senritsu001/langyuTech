@@ -15,7 +15,7 @@
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <!-- Custom CSS -->
-    <link href="css/business-frontpage.css" rel="stylesheet">
+    <link href="css/business-frontpage.css?v=1.0" rel="stylesheet">
     <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
     <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
     <!--[if lt IE 9]>
@@ -264,8 +264,92 @@
                     <h2 class="company-organization-title">組織図</h2>
                 </div>
                 <div class="company-organization-content">
-                    <div class="organization-image-wrapper">
-                        <img class="organization-image" src="images/companyOrganization.png" alt="組織図">
+                    <div class="org-chart-container">
+                        <div class="org-chart">
+                            <!-- Level 1: 株主総会 -->
+                            <div class="org-level-1">
+                                <div class="org-box org-box-top">
+                                    <div class="org-box-content">
+                                        <div class="org-box-icon">
+                                            <i class="fa fa-users" aria-hidden="true"></i>
+                                        </div>
+                                        <div class="org-box-title">株主総会</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Connector -->
+                            <div class="org-connector org-connector-vertical"></div>
+                            
+                            <!-- Level 2: 社長 -->
+                            <div class="org-level-2">
+                                <div class="org-box org-box-ceo">
+                                    <div class="org-box-content">
+                                        <div class="org-box-icon">
+                                            <i class="fa fa-user" aria-hidden="true"></i>
+                                        </div>
+                                        <div class="org-box-title">社長</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Connector -->
+                            <div class="org-connector org-connector-vertical"></div>
+                            
+                            <!-- Level 3: 事業部 -->
+                            <div class="org-level-3">
+                                <div class="org-box org-box-division org-box-left">
+                                    <div class="org-box-content">
+                                        <div class="org-box-icon">
+                                            <i class="fa fa-cogs" aria-hidden="true"></i>
+                                        </div>
+                                        <div class="org-box-title">システム事業部</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="org-box org-box-division org-box-right">
+                                    <div class="org-box-content">
+                                        <div class="org-box-icon">
+                                            <i class="fa fa-briefcase" aria-hidden="true"></i>
+                                        </div>
+                                        <div class="org-box-title">管理部</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Level 4: 部門 -->
+                            <div class="org-level-4">
+                                <!-- システム事業部の下の部門 -->
+                                <div class="org-level-4-left">
+                                    <div class="org-box org-box-department">
+                                        <div class="org-box-content">
+                                            <div class="org-box-title">第1システム部</div>
+                                        </div>
+                                    </div>
+                                    <div class="org-connector org-connector-vertical"></div>
+                                    <div class="org-box org-box-department">
+                                        <div class="org-box-content">
+                                            <div class="org-box-title">第2システム部</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- 管理部の下の部門 -->
+                                <div class="org-level-4-right">
+                                    <div class="org-box org-box-department">
+                                        <div class="org-box-content">
+                                            <div class="org-box-title">総務部</div>
+                                        </div>
+                                    </div>
+                                    <div class="org-connector org-connector-vertical"></div>
+                                    <div class="org-box org-box-department">
+                                        <div class="org-box-content">
+                                            <div class="org-box-title">人事部</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>

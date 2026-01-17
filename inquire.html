@@ -10,129 +10,134 @@
         <meta name="author" content="langyutech.jp,日本朗裕株式会社,日本朗裕(株)">
         <title>お問い合せ | 日本朗裕株式会社</title>
         <link rel="shortcut icon" href="images/logo/favicon.ico">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
         <link href="css/bootstrap.min.css" rel="stylesheet">
-        <link href="css/business-frontpage.css" rel="stylesheet">
+        <link href="css/business-frontpage.css?v=1.0" rel="stylesheet">
     </head>
 
     <body>
         <div id="ty_header"></div>
         <!-- Page Content -->
-        
-            <div class="center-block" style="text-align: center;">
-                <h4>お気軽にお問い合わせください。</h4>
-            </div>
+        <div class="inquire-section">
             <div class="container">
-                <form name="contactform" id="contactform" class="form-horizontal">
-                    <div class="form-group">
-                        <label class="control-label col-xs-3">氏名 <span class="label label-danger">必須</span></label>
-                        <div class="col-xs-9">
-                            <input type="text" class="form-control validate[required]" placeholder="朗裕 太郎" name="name">
+                <!-- 标题区域 -->
+                <div class="inquire-header-section">
+                    <div class="inquire-icon-wrapper">
+                        <i class="fa fa-envelope-o" aria-hidden="true"></i>
+                    </div>
+                    <h2 class="inquire-main-title">お気軽にお問い合わせください。</h2>
+                    <p class="inquire-subtitle">ご質問やご相談がございましたら、お気軽にお問い合わせください。<br>専門スタッフが丁寧に対応いたします。</p>
+                </div>
+                
+                <!-- 表单卡片 -->
+                <div class="inquire-form-card">
+                    <form name="contactform" id="contactform" class="inquire-form" onsubmit="return false;">
+                        <div class="inquire-form-group">
+                            <label class="inquire-label">氏名 <span class="inquire-required">必須</span></label>
+                            <input type="text" class="inquire-input validate[required]" placeholder="朗裕 太郎" name="name">
                         </div>
-                    </div>
-                    <div class="form-group">
-                        <label class="control-label col-xs-3">メールアドレス <span class="label label-danger">必須</span></label>
-                        <div class="col-xs-9">
-                            <input type="email" class="form-control validate[required,custom[email]]" placeholder="info@langyutech.jp" name="email">
+                        
+                        <div class="inquire-form-group">
+                            <label class="inquire-label">メールアドレス <span class="inquire-required">必須</span></label>
+                            <input type="email" class="inquire-input validate[required,custom[email]]" placeholder="info@langyutech.jp" name="email">
                         </div>
-                    </div>
-                    <div class="form-group">
-                        <label class="control-label col-xs-3">会社名前 </label>
-                        <div class="col-xs-9"><input type="text" class="form-control" placeholder="日本朗裕株式会社" name="company"></div>
-                    </div>
-                    <div class="form-group">
-                        <label class="control-label col-xs-3">電話番号 </label>
-                        <div class="col-xs-9"><input type="text" class="form-control validate[custom[phone]]" placeholder="123-4567-8900" name="tel"></div>
-                    </div>
+                        
+                        <div class="inquire-form-group">
+                            <label class="inquire-label">会社名前</label>
+                            <input type="text" class="inquire-input" placeholder="日本朗裕株式会社" name="company">
+                        </div>
+                        
+                        <div class="inquire-form-group">
+                            <label class="inquire-label">電話番号</label>
+                            <input type="text" class="inquire-input validate[custom[phone]]" placeholder="123-4567-8900" name="tel">
+                        </div>
         
-                    <div class="form-group">
-                        <label class="control-label col-xs-3">件名 </label>
-                        <div class="col-xs-9">
-                            <label class="radio-inline">
-                                <input type="radio" name="subject" value="bp" id="subject01" onclick="changeDisabled()"> ビジネスパートナーについて
-                            </label>
-                            <label class="radio-inline">
-                                <input type="radio" name="subject" value="service" id="subject02" onclick="changeDisabled()">サービスについて
-                            </label>
-                            <label class="radio-inline">
-                                <input type="radio" name="subject" value="recruit" id="subject03" onclick="changeDisabled()">採用について
-                            </label>
-                            <label class="radio-inline">
-                                <input type="radio" name="subject" value="other" id="subject04" onclick="changeDisabled()">その他(下記の件名にご記入ください)
-                            </label>
+                        <div class="inquire-form-group">
+                            <label class="inquire-label">件名 <span class="inquire-required">必須</span></label>
+                            <div class="inquire-radio-group">
+                                <label class="inquire-radio-label">
+                                    <input type="radio" name="subject" value="bp" id="subject01" onclick="changeDisabled()" class="validate[required]">
+                                    <span class="inquire-radio-custom"></span>
+                                    <span class="inquire-radio-text">ビジネスパートナーについて</span>
+                                </label>
+                                <label class="inquire-radio-label">
+                                    <input type="radio" name="subject" value="service" id="subject02" onclick="changeDisabled()" class="validate[required]">
+                                    <span class="inquire-radio-custom"></span>
+                                    <span class="inquire-radio-text">サービスについて</span>
+                                </label>
+                                <label class="inquire-radio-label">
+                                    <input type="radio" name="subject" value="recruit" id="subject03" onclick="changeDisabled()" class="validate[required]">
+                                    <span class="inquire-radio-custom"></span>
+                                    <span class="inquire-radio-text">採用について</span>
+                                </label>
+                                <label class="inquire-radio-label">
+                                    <input type="radio" name="subject" value="other" id="subject04" onclick="changeDisabled()" class="validate[required]">
+                                    <span class="inquire-radio-custom"></span>
+                                    <span class="inquire-radio-text">その他(下記の件名にご記入ください)</span>
+                                </label>
+                            </div>
                         </div>
-                    </div>
-                    <div class="form-group">
-                        <label class="control-label col-xs-3"> </label>
-                        <div class="col-xs-9">
-                            <input type="text" class="form-control validate[condRequired[subject04]]" placeholder="〇〇について" id="otherContactComent" name="otherContactComent">
+                        
+                        <div class="inquire-form-group" id="otherSubjectGroup" style="display: none;">
+                            <input type="text" class="inquire-input validate[condRequired[subject04]]" placeholder="〇〇について" id="otherContactComent" name="otherContactComent">
                         </div>
-                    </div>
         
-                    <div class="form-group">
-                        <label class="control-label col-xs-3">お問い合わせ内容 <span class="label label-danger">必須</span></label>
-                        <div class="col-xs-9">
-                            <textarea placeholder="お問い合わせ内容" rows="10" class="form-control validate[required]" name="message"></textarea>
+                        <div class="inquire-form-group">
+                            <label class="inquire-label">お問い合わせ内容 <span class="inquire-required">必須</span></label>
+                            <textarea placeholder="お問い合わせ内容をご記入ください" rows="8" class="inquire-textarea validate[required]" name="message"></textarea>
                         </div>
-                    </div>
-                    <div class="form-group">
-                        <label class="control-label col-xs-3">個人情報の取り扱いについて </label>
-                        <div class="col-xs-9">
-                            <textarea placeholder="お問い合わせ内容" rows="10" class="form-control validate[required]" readonly>
-    個人情報の取扱いについて（お問い合わせフォーム）
-    
-    (１) 事業者の名称 日本朗裕株式会社
-    
-    (２) 個人情報保護管理者の氏名又は職名、所属及び連絡先
-    個人情報保護管理者：常務執行役員 銭 立
-    メール：info@langyutech.jp ＴＥＬ：03-6429-7162
-    
-    (３) 個人情報の利用目的 ・お問い合わせ、資料請求に対応するため。弊社サービスのご案内のため
-    
-    (４) 個人情報の第三者提供について
-    取得した個人情報は法令等による場合を除いて第三者に提供することはありません。
-    
-    (５) 個人情報の取扱いの委託について
-    取得した個人情報の取扱いの全部又は、一部を委託することがあります。
-    委託に際しては、個人情報の取扱いについて当社水準と同等かそれ以上の安全を担保できる事業者を選定します。
-    
-    (６) 必要な個人情報を提供いただけない場合に生じる結果
-    お問い合わせに必要な個人情報をご提供いただけない場合は、お問い合わせ内容に回答出来ない場合があります。
-    
-    (７) 開示対象個人情報の開示等および問い合わせ窓口について
-    ご本人からの請求により、当社が保有する開示対象個人情報に関する開示、利用目的の通知、内容の訂正・追加または削除、
-    利用停止、消去および第三者提供の停止、第三者提供記録の開示に応じます。
-    ご連絡窓口は、下記「当社の個人情報の取扱いに関する苦情、相談等の問合せ先」を参照してください。
-    
-    (８) 本人が容易に認識できない方法による個人情報の取得
-    クッキーやウェブビーコン等を用いるなどして、本人が容易に認識できない方法による個人情報の取得は行っておりません。
-    
-    (９) 個人情報の安全管理措置について
-    取得した個人情報については、漏洩、減失またはき損の防止と是正、その他個人情報の安全管理のために必要かつ適切な措置を講じます。
-    お問い合わせおいて取得した個人情報は、当社内において保管期間を定め、保管期間経過後は削除又は破棄いたします。
-    
-    (１０) 個人情報保護方針 当社ホームページの個人情報保護方針をご覧下さい。
-    
-    (１１) 当社の個人情報の取扱いに関する苦情、相談等の問合せ先
-    【個人情報お問い合わせ窓口】
-    窓口責任者：個人情報保護管理者 住 所：〒101-0032 東京都千代田区岩本町2-7-13
-    渡辺ビル3階 ＴＥＬ：03-6429-7162 メール：info@langyutech.jp
-                        </textarea>
-                        <label style="padding-top: 15px;"><input class="validate[required]" type="checkbox" id="agree" name="agree"/> 同意する </label><span class="label label-danger">必須</span>
-                    </div>
-                    <div class="form-group"></div>
-                        <div class="center-block" style="text-align: center;">
-                            <button style="width: 220px" type="button" id="btnSend" class="btn btn-primary btn-lg">  送信する  </button>
+                        
+                        <div class="inquire-form-group">
+                            <label class="inquire-label">個人情報の取り扱いについて</label>
+                            <div class="inquire-privacy-box">
+                                <div class="inquire-privacy-content">
+                                    <p><strong>個人情報の取扱いについて（お問い合わせフォーム）</strong></p>
+                                    <p><strong>(１) 事業者の名称</strong> 日本朗裕株式会社</p>
+                                    <p><strong>(２) 個人情報保護管理者の氏名又は職名、所属及び連絡先</strong><br>
+                                    個人情報保護管理者：常務執行役員 銭 立<br>
+                                    メール：info@langyutech.jp ＴＥＬ：03-6429-7162</p>
+                                    <p><strong>(３) 個人情報の利用目的</strong> ・お問い合わせ、資料請求に対応するため。弊社サービスのご案内のため</p>
+                                    <p><strong>(４) 個人情報の第三者提供について</strong><br>
+                                    取得した個人情報は法令等による場合を除いて第三者に提供することはありません。</p>
+                                    <p><strong>(５) 個人情報の取扱いの委託について</strong><br>
+                                    取得した個人情報の取扱いの全部又は、一部を委託することがあります。<br>
+                                    委託に際しては、個人情報の取扱いについて当社水準と同等かそれ以上の安全を担保できる事業者を選定します。</p>
+                                    <p><strong>(６) 必要な個人情報を提供いただけない場合に生じる結果</strong><br>
+                                    お問い合わせに必要な個人情報をご提供いただけない場合は、お問い合わせ内容に回答出来ない場合があります。</p>
+                                    <p><strong>(７) 開示対象個人情報の開示等および問い合わせ窓口について</strong><br>
+                                    ご本人からの請求により、当社が保有する開示対象個人情報に関する開示、利用目的の通知、内容の訂正・追加または削除、
+                                    利用停止、消去および第三者提供の停止、第三者提供記録の開示に応じます。<br>
+                                    ご連絡窓口は、下記「当社の個人情報の取扱いに関する苦情、相談等の問合せ先」を参照してください。</p>
+                                    <p><strong>(８) 本人が容易に認識できない方法による個人情報の取得</strong><br>
+                                    クッキーやウェブビーコン等を用いるなどして、本人が容易に認識できない方法による個人情報の取得は行っておりません。</p>
+                                    <p><strong>(９) 個人情報の安全管理措置について</strong><br>
+                                    取得した個人情報については、漏洩、減失またはき損の防止と是正、その他個人情報の安全管理のために必要かつ適切な措置を講じます。<br>
+                                    お問い合わせおいて取得した個人情報は、当社内において保管期間を定め、保管期間経過後は削除又は破棄いたします。</p>
+                                    <p><strong>(１０) 個人情報保護方針</strong> 当社ホームページの個人情報保護方針をご覧下さい。</p>
+                                    <p><strong>(１１) 当社の個人情報の取扱いに関する苦情、相談等の問合せ先</strong><br>
+                                    【個人情報お問い合わせ窓口】<br>
+                                    窓口責任者：個人情報保護管理者 住 所：〒101-0032 東京都千代田区岩本町2-7-13<br>
+                                    渡辺ビル3階 ＴＥＬ：03-6429-7162 メール：info@langyutech.jp</p>
+                                </div>
+                            </div>
+                            <label class="inquire-checkbox-label" for="agree">
+                                <input type="checkbox" class="inquire-checkbox" id="agree" name="agree">
+                                <span class="inquire-checkbox-custom"></span>
+                                <span class="inquire-checkbox-text">同意する <span class="inquire-required">必須</span></span>
+                            </label>
+                            <div id="agreeError"></div>
                         </div>
-                    </div>
-                    <!-- <div class="form-group">
-                        <div class="col-sm-offset-6 col-sm-6">
-                            <button type="button" id="btnSend" class="btn btn-primary btn-lg">送信</button>
+                        
+                        <div class="inquire-form-submit">
+                            <button type="button" id="btnSend" class="inquire-submit-btn">
+                                <i class="fa fa-paper-plane" aria-hidden="true"></i>
+                                <span>送信する</span>
+                            </button>
                         </div>
-                    </div> -->
+                    </form>
+                </div>
             </div>
-                </form>
-        <hr>
-    </div>
+        </div>
 
         <!-- /.container -->
         <div id="ty_footer"></div>
@@ -152,58 +157,497 @@
         function changeDisabled() {
 			if ( document.contactform["subject"][3].checked ) {
 				document.contactform["otherContactComent"].disabled = false;
+				$("#otherSubjectGroup").fadeIn(300);
 			} else {
 				document.contactform["otherContactComent"].disabled = true;
                 $(".otherContactComentformError.parentFormcontactform.formError").css("display", "none");
+                $("#otherSubjectGroup").fadeOut(300);
                 // $('#otherContactComent').validationEngine('hide');
+			}
+			
+			// 件名が選択されたら、エラーメッセージをクリア
+			var selectedSubject = $('input[name="subject"]:checked');
+			if (selectedSubject.length > 0) {
+				// すべてのsubject radioボタンのエラーをクリア
+				$('input[name="subject"]').each(function() {
+					$(this).validationEngine('hide');
+				});
+				// radio groupのエラーもクリア
+				$('.inquire-radio-group').validationEngine('hide');
 			}
 		}
 		window.onload = changeDisabled;
 
+		// フィールド名マッピング
+		var fieldNameMap = {
+			'name': '氏名',
+			'email': 'メールアドレス',
+			'subject': '件名',
+			'message': 'お問い合わせ内容',
+			'agree': '個人情報の取り扱いについての同意'
+		};
+		
 		$(document).ready(function () {
+			// カスタムエラーメッセージフォーマット関数
+			function getFieldLabel(field) {
+				var $field = $(field);
+				var $label = $field.closest('.inquire-form-group').find('.inquire-label');
+				if ($label.length > 0) {
+					var labelText = $label.clone().children().remove().end().text().trim();
+					// "必須"などの余分なテキストを削除
+					labelText = labelText.replace(/\s*必須.*$/, '');
+					return labelText;
+				}
+				// フォールバック: name属性からフィールド名を取得
+				var name = $field.attr('name');
+				return fieldNameMap[name] || name;
+			}
+			
+			// エラーメッセージをカスタマイズ
+			$(document).on('jqv.form.result', function(event, errorFound, evv) {
+				if (errorFound) {
+					setTimeout(function() {
+						// まず、checkboxのエラーメッセージを削除（手動で処理するため）
+						$('#agree').validationEngine('hide');
+						$('#agree').closest('.inquire-checkbox-label').find('.formError').remove();
+						$('#agree').closest('.inquire-form-group').find('.formError').each(function() {
+							var $error = $(this);
+							var $field = $error.prev('input, textarea, select');
+							if ($field.length === 0 || $field.attr('id') === 'agree') {
+								$error.remove();
+							}
+						});
+						
+						// まず、不要なエラーメッセージを削除
+						$('.formError').each(function() {
+							var $error = $(this);
+							
+							// #agreeError内のエラーメッセージは保護（手動で管理するため）
+							if ($error.closest('#agreeError').length > 0) {
+								return;
+							}
+							
+							var $content = $error.find('.formErrorContent');
+							var errorText = $content.text();
+							
+							// checkbox関連のエラーメッセージを削除
+							if ($error.closest('.inquire-checkbox-label').length > 0) {
+								$error.remove();
+								return;
+							}
+							
+							// "選択してください"などの不要なメッセージをフィルタリング
+							if (errorText.indexOf('選択してください') >= 0 || 
+							    errorText.indexOf('名にご記入ください') >= 0 ||
+							    errorText.indexOf('チェックボックスをチェックしてください') >= 0 ||
+							    errorText.match(/選択してください.*名にご記入ください/) ||
+							    errorText.match(/.*選択してください.*/)) {
+								$error.remove();
+								return;
+							}
+						});
+						
+						// エラーメッセージにフィールド名を追加
+						$('.formError').each(function() {
+							var $error = $(this);
+							
+							// #agreeError内のエラーメッセージは保護（手動で管理するため）
+							if ($error.closest('#agreeError').length > 0) {
+								return;
+							}
+							
+							var $content = $error.find('.formErrorContent');
+							var errorText = $content.text();
+							
+							// 既にフィールド名が含まれている場合はスキップ
+							if (errorText.match(/^[^は]+は必須項目です$/)) {
+								return;
+							}
+							
+							// フィールドを探す
+							var $field = $error.prev('input, textarea, select');
+							if ($field.length === 0) {
+								// radio buttonの場合
+								var formGroup = $error.closest('.inquire-form-group');
+								if (formGroup.length > 0) {
+									$field = formGroup.find('input[type="radio"], input[type="checkbox"]').first();
+								}
+							}
+                            // ★agree(checkbox)は #agreeError で手動表示するため、この処理では触らない
+                            if ($field.length > 0 && $field.attr('id') === 'agree') {
+                                return;
+                            }
+							
+							if ($field.length > 0 && errorText.indexOf('必須項目') >= 0) {
+								var fieldLabel = getFieldLabel($field);
+								var newErrorText = fieldLabel + 'は必須項目です';
+								$content.text(newErrorText);
+							}
+						});
+					}, 50);
+				}
+			});
+			
 			$("#contactform").validationEngine('attach', {
-				promptPosition: "bottomLeft" //アラートの吹き出しを左下に設定
+				promptPosition: "bottomLeft", //アラートの吹き出しを左下に設定
+				scroll: false, // 自動スクロールを無効化（カスタムスクロールを使用）
+				focusFirstField: false, // 自動フォーカスを無効化（カスタムフォーカスを使用）
+				showOneMessage: false, // 複数のエラーメッセージを表示
+				showArrow: true, // エラー矢印を表示
+				showArrowOnRadioAndCheckbox: false, // ラジオとチェックボックスで矢印を非表示
+				autoPositionUpdate: true, // 自動位置更新を有効化
+				bindMethod: "bind", // イベントバインディング方法
+				ajaxFormValidation: false, // AJAXバリデーションを無効化（パフォーマンス向上）
+				ajaxFormValidationURL: false, // AJAXバリデーションURLを無効化
+				onValidationComplete: false, // バリデーション完了時のコールバックを無効化
+				bindKeyup: true, // キーアップ時にバリデーション
+				bindHover: false, // ホバー時にバリデーションを無効化（パフォーマンス向上）
+				validateNonVisibleFields: true, // 非表示フィールドもバリデーション
+				validateAttribute: "class" // バリデーション属性をclassに設定
+			});
+			
+			// 件名radioボタンが変更されたときにエラーをクリア
+			$('input[name="subject"]').on('change', function() {
+				var selectedSubject = $('input[name="subject"]:checked');
+				if (selectedSubject.length > 0) {
+					// すべてのsubject radioボタンのエラーをクリア
+					$('input[name="subject"]').each(function() {
+						$(this).validationEngine('hide');
+						$(this).removeClass('formError');
+					});
+					// radio groupのエラーもクリア
+					$('.inquire-radio-group').validationEngine('hide');
+					$('.inquire-radio-group').removeClass('formError');
+					// 手動でエラーメッセージを削除
+					$('.inquire-radio-group').next('.formError').remove();
+					$('.inquire-radio-group').parent().find('.formError').remove();
+					$('.inquire-form-group').has('.inquire-radio-group').find('.formError').remove();
+				}
+			});
+			
+            // 同意checkbox: チェックされたらエラー表示をクリア
+            $(document).on('change', '#agree', function () {
+            if (this.checked) {
+                // ① label外のエラーメッセージを消す
+                $('#agreeError').empty();
+
+                // ② validationEngine系の残骸も消す（保険）
+                $(this).validationEngine('hide');
+                $(this).closest('.inquire-form-group').find('.formError').remove();
+                $(this).closest('.inquire-checkbox-label').find('.formError').remove();
+                $(this).removeClass('formError');
+
+                // ③ 赤枠などを戻す
+                $(this).next('.inquire-checkbox-custom').css({
+                'border-color': '',
+                'background-color': ''
+                });
+            }
+            });
+
+		});
+		// フォームのデフォルト送信を防止
+		$(document).ready(function() {
+			$("#contactform").on("submit", function(e) {
+				e.preventDefault();
+				e.stopPropagation();
+				return false;
 			});
 		});
+		
+		// 确保模态框关闭时清理backdrop和body类
+		$(document).on('hidden.bs.modal', '.modal', function () {
+			$('.modal-backdrop').remove();
+			$('body').removeClass('modal-open');
+			$('body').css('padding-right', '');
+		});
+		
+		// 手动绑定关闭按钮点击事件（确保关闭按钮可用）
+		$(document).on('click', '.inquire-modal-close, .inquire-modal-btn[data-dismiss="modal"]', function(e) {
+			e.preventDefault();
+			e.stopPropagation();
+			var $modal = $(this).closest('.modal');
+			if ($modal.length) {
+				$modal.modal('hide');
+				// 确保清理backdrop
+				setTimeout(function() {
+					$('.modal-backdrop').remove();
+					$('body').removeClass('modal-open');
+					$('body').css('padding-right', '');
+				}, 300);
+			}
+		});
+		
 		$(function () {
-			$("#btnSend").on("click", function () {
-				if ($("#contactform").validationEngine("validate")) {
-					$("#btnSend").prop("disabled", true);
-						// フォームのデータをJSONに変換
-						var rawData = $('#contactform').serializeArray();
-						var data = {};
-						jQuery.each(rawData, function(i, e) {
-							data[e.name] = e.value;
-						});
-						// Ajaxを使ってメールを送信
-						$.ajax({
-							type: "POST",
-							url: "https://contact.langyutech.jp/sendmail",
-							dataType: "json",
-							data: JSON.stringify(data),
-							contentType: 'application/json',
-							scriptCharset: 'utf-8',
-							success: function(outdata, dataType) {
-								if (outdata[0] == "OK") {
-                                    $("#btnSend").prop("disabled", true);
-                                    $('#contatcOKModal').modal();
-                                }
-							},
-							error: function(XMLHttpRequest, textStatus, errorThrown) {
-								$("#btnSend").prop("disabled", false);
-                                $('#contatcErrorModal').modal();
-							}
+			$("#btnSend").on("click", function (e) {
+				e.preventDefault();
+				e.stopPropagation();
+				
+				var isValid = true; // 初期値をtrueに設定
+				
+				// 1️⃣ agree のバリデーション（最前面で処理）
+				var agreeChecked = $('#agree').is(':checked');
+				if (!agreeChecked) {
+					$('#agreeError').html(
+						'<span class="inquire-required">' +
+							'<i class="fa fa-exclamation-triangle" aria-hidden="true"></i>' +
+							' * 個人情報の取り扱いについての同意は必須項目です' +
+						'</span>'
+					);
+					isValid = false;
+					$('#agree').next('.inquire-checkbox-custom').css({
+						'border-color': '#dc3545',
+						'background-color': '#fff5f5'
 					});
 				} else {
-
+					$('#agreeError').empty();
+					$('#agree').next('.inquire-checkbox-custom').css({
+						'border-color': '',
+						'background-color': ''
+					});
+				}
+				
+				// 件名が選択されている場合は、事前にエラーをクリア
+				var selectedSubject = $('input[name="subject"]:checked');
+				if (selectedSubject.length > 0) {
+					$('input[name="subject"]').each(function() {
+						$(this).validationEngine('hide');
+					});
+					$('.inquire-radio-group').validationEngine('hide');
+					$('.inquire-radio-group').next('.formError').remove();
+					$('.inquire-radio-group').parent().find('.formError').remove();
+				}
+				
+				// 件名のバリデーションを手動で確認
+				if (selectedSubject.length === 0) {
+					isValid = false;
+					// エラーメッセージが既に存在しない場合のみ作成
+					var $radioGroup = $('.inquire-radio-group');
+					if ($radioGroup.next('.formError').length === 0) {
+						// 他のエラーメッセージと同じスタイル（CSSの::beforeで⚠が自動追加される）
+						var errorMsg = '* 必須項目です';
+						var $errorDiv = $('<div class="formError" style="margin-top: 12px;"><div class="formErrorContent">' + errorMsg + '</div></div>');
+						$radioGroup.after($errorDiv);
+					}
+				} else {
+					// 件名が選択されている場合、エラーを削除
+					$('.inquire-radio-group').next('.formError').remove();
+				}
+				
+				// 即座にバリデーション実行
+				var formValidationResult = $("#contactform").validationEngine("validate", {
+					scroll: false,
+					focusFirstField: false
+				});
+				
+				// 手動バリデーションとフォームバリデーションの結果を結合
+				// 注意：isValidが既にfalseの場合は保持する
+				if (!formValidationResult && isValid) {
+					isValid = false;
+				}
+				
+				// 最終確認：チェックボックスが未選択の場合は必ずfalse
+				if (!$('#agree').is(':checked')) {
+					isValid = false;
+				}
+				
+				if (isValid) {
+					$("#btnSend").prop("disabled", true);
+					$("#btnSend").html('<i class="fa fa-spinner fa-spin" aria-hidden="true"></i> <span>送信中...</span>');
+					
+					// フォームのデータをJSONに変換
+					var rawData = $('#contactform').serializeArray();
+					var data = {};
+					jQuery.each(rawData, function(i, e) {
+						data[e.name] = e.value;
+					});
+					
+					// Ajaxを使ってメールを送信
+					$.ajax({
+						type: "POST",
+						url: "https://contact.langyutech.jp/sendmail",
+						dataType: "json",
+						data: JSON.stringify(data),
+						contentType: 'application/json',
+						scriptCharset: 'utf-8',
+						timeout: 30000, // 30秒タイムアウト
+						success: function(outdata, textStatus, jqXHR) {
+							console.log("AJAX Success:", outdata);
+							// レスポンスの形式を確認
+							if (outdata && (outdata[0] == "OK" || outdata.status == "OK" || outdata.success == true)) {
+								$("#btnSend").prop("disabled", true);
+								$("#btnSend").html('<i class="fa fa-paper-plane" aria-hidden="true"></i> <span>送信する</span>');
+								// モーダルを表示（Bootstrap 3の方法）
+								setTimeout(function() {
+									console.log("Showing success modal");
+									var $modal = $('#contatcOKModal');
+									if ($modal.length) {
+										$modal.modal('show');
+										// フォールバック：直接表示する
+										setTimeout(function() {
+											if (!$modal.hasClass('in')) {
+												$modal.addClass('in').css({
+													'display': 'block',
+													'z-index': '1050'
+												});
+												$('body').addClass('modal-open');
+												// バックドロップを追加
+												if ($('.modal-backdrop').length === 0) {
+													$('body').append('<div class="modal-backdrop fade in"></div>');
+												}
+											}
+										}, 50);
+									} else {
+										console.error("Modal element not found: #contatcOKModal");
+									}
+								}, 100);
+							} else {
+								$("#btnSend").prop("disabled", false);
+								$("#btnSend").html('<i class="fa fa-paper-plane" aria-hidden="true"></i> <span>送信する</span>');
+								var $errorModal1 = $('#contatcErrorModal');
+								if ($errorModal1.length) {
+									$errorModal1.modal('show');
+									setTimeout(function() {
+										if (!$errorModal1.hasClass('in')) {
+											$errorModal1.addClass('in').css({'display': 'block', 'z-index': '1050'});
+											$('body').addClass('modal-open');
+											if ($('.modal-backdrop').length === 0) {
+												$('body').append('<div class="modal-backdrop fade in"></div>');
+											}
+										}
+									}, 50);
+								}
+							}
+						},
+						error: function(XMLHttpRequest, textStatus, errorThrown) {
+							console.log("AJAX Error:", textStatus, errorThrown);
+							$("#btnSend").prop("disabled", false);
+							$("#btnSend").html('<i class="fa fa-paper-plane" aria-hidden="true"></i> <span>送信する</span>');
+							var $errorModal2 = $('#contatcErrorModal');
+							if ($errorModal2.length) {
+								$errorModal2.modal('show');
+								setTimeout(function() {
+									if (!$errorModal2.hasClass('in')) {
+										$errorModal2.addClass('in').css({'display': 'block', 'z-index': '1050'});
+										$('body').addClass('modal-open');
+										if ($('.modal-backdrop').length === 0) {
+											$('body').append('<div class="modal-backdrop fade in"></div>');
+										}
+									}
+								}, 50);
+							}
+						}
+					});
+				} else {
+					// まず、不要なエラーメッセージを削除
+					setTimeout(function() {
+						$('.formError').each(function() {
+							var $error = $(this);
+							var $content = $error.find('.formErrorContent');
+							var errorText = $content.text();
+							
+							// "選択してください"などの不要なメッセージをフィルタリング
+							if (errorText.indexOf('選択してください') >= 0 || 
+							    errorText.indexOf('名にご記入ください') >= 0 ||
+							    errorText.match(/選択してください.*名にご記入ください/) ||
+							    errorText.match(/.*選択してください.*/)) {
+								$error.remove();
+								return;
+							}
+						});
+						
+						// エラーメッセージにフィールド名を追加
+						$('.formError').each(function() {
+							var $error = $(this);
+							var $content = $error.find('.formErrorContent');
+							var errorText = $content.text();
+							
+							// 既にフィールド名が含まれている場合はスキップ
+							if (errorText.match(/^[^は]+は必須項目です$/)) {
+								return;
+							}
+							
+							// フィールドを探す
+							var $field = $error.prev('input, textarea, select');
+							if ($field.length === 0) {
+								// radio buttonまたはcheckboxの場合
+								var formGroup = $error.closest('.inquire-form-group');
+								if (formGroup.length > 0) {
+									$field = formGroup.find('input[type="radio"], input[type="checkbox"]').first();
+								}
+							}
+							
+							if ($field.length > 0) {
+								// フィールドラベルを取得
+								var $label = $field.closest('.inquire-form-group').find('.inquire-label');
+								var fieldLabel = '';
+								
+								if ($label.length > 0) {
+									fieldLabel = $label.clone().children().remove().end().text().trim();
+									// "必須"などの余分なテキストを削除
+									fieldLabel = fieldLabel.replace(/\s*必須.*$/, '').trim();
+								} else {
+									// フォールバック: name属性からフィールド名を取得
+									var name = $field.attr('name');
+									fieldLabel = fieldNameMap[name] || name;
+								}
+								
+								// checkboxの場合は特別な処理
+								if ($field.attr('type') === 'checkbox' && $field.attr('id') === 'agree') {
+									fieldLabel = '個人情報の取り扱いについての同意';
+								}
+								
+								// エラーメッセージを更新
+								if (errorText.indexOf('必須項目') >= 0 && fieldLabel) {
+									$content.text(fieldLabel + 'は必須項目です');
+								}
+							}
+						});
+					}, 100);
+					
+					// バリデーションエラーがある場合、即座に最初のエラーフィールドにスクロール
+					// requestAnimationFrameを使ってDOM更新後に実行（ほぼ即座）
+					requestAnimationFrame(function() {
+						requestAnimationFrame(function() {
+							var firstError = $('.formError').first();
+							if (firstError.length > 0) {
+								var errorInput = firstError.prev('input, textarea, select');
+								if (errorInput.length === 0) {
+									// formErrorが別の場所にある場合、関連する入力フィールドを探す
+									var formGroup = firstError.closest('.inquire-form-group');
+									if (formGroup.length > 0) {
+										errorInput = formGroup.find('input, textarea, select').first();
+									}
+								}
+								
+								if (errorInput.length > 0) {
+									var offsetTop = errorInput.offset().top;
+									var headerHeight = $('.navbar').outerHeight() || 70;
+									var scrollPosition = offsetTop - headerHeight - 30;
+									
+									$('html, body').animate({
+										scrollTop: scrollPosition
+									}, 300, 'swing', function() {
+										// スクロール完了後、入力フィールドにフォーカスを当てる
+										errorInput.focus();
+										// 入力フィールドをハイライトするアニメーション
+										errorInput.addClass('error-highlight');
+										setTimeout(function() {
+											errorInput.removeClass('error-highlight');
+										}, 800);
+									});
+								} else {
+									// フォールバック：エラーメッセージ自体にスクロール
+									var errorOffset = firstError.offset().top;
+									var headerHeight = $('.navbar').outerHeight() || 70;
+									$('html, body').animate({
+										scrollTop: errorOffset - headerHeight - 20
+									}, 300);
+								}
+							}
+						});
+					});
                 }
-
-            // 後処理
-            setTimeout(function(){
-                var scrollToppx=$(window).scrollTop();
-                // alert("後処理" + scrollToppx);
-                $(window).scrollTop(scrollToppx - 60);
-            }, 1150);
 			});
 
 		});
@@ -227,37 +671,59 @@
         </script>
     <!-- End Google Analytics -->
 
-		<!-- モーダル・ダイアログ -->
-		<div class="modal fade" id="contatcOKModal" tabindex="-1">
-			<div class="modal-dialog">
-				<div class="modal-content modal-dialog-centered">
-					<div class="modal-header">
-						<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-						<h4 class="modal-title">問い合わせ完了</h4>
+		<!-- モーダル・ダイアログ - 問い合わせ完了 -->
+		<div class="modal fade" id="contatcOKModal" tabindex="-1" role="dialog" aria-labelledby="okModalLabel">
+			<div class="modal-dialog modal-dialog-centered inquire-modal-dialog" role="document">
+				<div class="modal-content inquire-modal-content inquire-modal-success">
+					<div class="modal-header inquire-modal-header">
+						<button type="button" class="close inquire-modal-close" data-dismiss="modal" aria-label="Close">
+							<span aria-hidden="true">&times;</span>
+						</button>
+						<div class="inquire-modal-icon success-icon">
+							<i class="fa fa-check-circle" aria-hidden="true"></i>
+						</div>
+						<h4 class="modal-title inquire-modal-title">問い合わせ完了</h4>
 					</div>
-					<div class="modal-body">
-						問い合わせありがとうございました。
+					<div class="modal-body inquire-modal-body">
+						<p>問い合わせありがとうございました。</p>
+						<p class="inquire-modal-subtitle">担当者より順次ご連絡させていただきます。</p>
 					</div>
-					<div class="modal-footer">
-						<button type="button" class="btn btn-primary" data-bs-dismiss="modal">閉じる</button>
+					<div class="modal-footer inquire-modal-footer">
+						<button type="button" class="btn inquire-modal-btn inquire-modal-btn-success" data-dismiss="modal">
+							<i class="fa fa-check" aria-hidden="true"></i>
+							<span>閉じる</span>
+						</button>
 					</div>
 				</div>
 			</div>
 		</div>
 
-		<!-- モーダル・ダイアログ -->
-		<div class="modal fade" id="contatcErrorModal" tabindex="-1">
-			<div class="modal-dialog modal-dialog-centered">
-				<div class="modal-content">
-					<div class="modal-header">
-						<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-						<h4 class="modal-title">問い合わせ失敗</h4>
+		<!-- モーダル・ダイアログ - 問い合わせ失敗 -->
+		<div class="modal fade" id="contatcErrorModal" tabindex="-1" role="dialog" aria-labelledby="errorModalLabel">
+			<div class="modal-dialog modal-dialog-centered inquire-modal-dialog" role="document">
+				<div class="modal-content inquire-modal-content inquire-modal-error">
+					<div class="modal-header inquire-modal-header">
+						<button type="button" class="close inquire-modal-close" data-dismiss="modal" aria-label="Close">
+							<span aria-hidden="true">&times;</span>
+						</button>
+						<div class="inquire-modal-icon error-icon">
+							<i class="fa fa-exclamation-circle" aria-hidden="true"></i>
+						</div>
+						<h4 class="modal-title inquire-modal-title">問い合わせ失敗</h4>
 					</div>
-					<div class="modal-body">
-						大変申し訳ございませんでした、「info@langyutech.jp」までに問い合わせしてください。
+					<div class="modal-body inquire-modal-body">
+						<p>大変申し訳ございませんでした、送信に失敗しました。</p>
+						<p class="inquire-modal-subtitle">以下のメールアドレスまで直接お問い合わせください。</p>
+						<p class="inquire-modal-email">
+							<i class="fa fa-envelope" aria-hidden="true"></i>
+							<a href="mailto:info@langyutech.jp">info@langyutech.jp</a>
+						</p>
 					</div>
-					<div class="modal-footer">
-						<button type="button" class="btn btn-primary" data-bs-dismiss="modal">閉じる</button>
+					<div class="modal-footer inquire-modal-footer">
+						<button type="button" class="btn inquire-modal-btn inquire-modal-btn-error" data-dismiss="modal">
+							<i class="fa fa-times" aria-hidden="true"></i>
+							<span>閉じる</span>
+						</button>
 					</div>
 				</div>
 			</div>

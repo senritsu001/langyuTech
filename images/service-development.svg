@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="devGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#004196;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0056b3;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+      <feOffset dx="0" dy="2" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#devGrad)"/>
+  <g fill="white" opacity="0.95" filter="url(#shadow)">
+    <!-- Modern code brackets with depth -->
+    <path d="M 180 200 L 150 300 L 180 400 M 620 200 L 650 300 L 620 400" 
+          stroke="white" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Server/System blocks with 3D effect -->
+    <rect x="280" y="180" width="240" height="160" rx="12" fill="white" opacity="0.25" stroke="white" stroke-width="2"/>
+    <rect x="300" y="200" width="200" height="25" rx="6" fill="white"/>
+    <rect x="300" y="245" width="200" height="25" rx="6" fill="white"/>
+    <rect x="300" y="290" width="200" height="25" rx="6" fill="white"/>
+    <!-- Enhanced gear icon -->
+    <circle cx="400" cy="420" r="70" fill="none" stroke="white" stroke-width="8" opacity="0.8"/>
+    <circle cx="400" cy="420" r="25" fill="white"/>
+    <circle cx="400" cy="420" r="8" fill="url(#devGrad)"/>
+    <!-- Decorative elements -->
+    <circle cx="120" cy="120" r="3" fill="white" opacity="0.6"/>
+    <circle cx="680" cy="480" r="3" fill="white" opacity="0.6"/>
+  </g>
+</svg>

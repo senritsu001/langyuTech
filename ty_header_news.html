@@ -24,22 +24,24 @@
             </ul>
         </div>
         <!-- 移动端菜单按钮 -->
-        <button class="navbar-toggler d-md-none" type="button" data-bs-toggle="modal" data-bs-target="#menuModal" aria-label="Toggle navigation">
+        <button class="navbar-toggler d-md-none" type="button" onclick="openMobileMenu()" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
     </div>
 </nav>
 <div class="modal fade fullscreen" id="menuModal"  tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
     <div class="modal-dialog">
-      <div class="modal-content">
+        <div class="modal-content">
         <div class="modal-header modal-header-custom">
             <div class="head-logo">
                 <a href="index.html" class="">
-                    <img src="images/logo.svg" alt="Image">
+                    <img src="images/logo.svg" alt="Image" class="">
                     <!-- <span class="logo-text">日本朗裕</span> -->
                 </a>
             </div>
-         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+            </button>
         </div>
         <div id="main-nav" class="modal-body moal-body-custom">
             <ul class="nav navbar-nav navbar-right navbar-right-custom">

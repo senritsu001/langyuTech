@@ -38,10 +38,10 @@ function openMobileMenu() {
         oldBackdrop.remove();
     }
     
-    // 添加新的 backdrop
+    // 添加新的 backdrop - 全屏覆盖，支持safe-area
     var backdrop = document.createElement('div');
     backdrop.className = 'modal-backdrop fade in';
-    backdrop.style.cssText = 'z-index: 1040; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.5);';
+    backdrop.style.cssText = 'z-index: 1040; position: fixed; top: 0; right: 0; bottom: 0; left: 0; width: 100vw; height: 100dvh; min-width: 100vw; min-height: 100vh; background-color: rgba(0, 0, 0, 0.5); margin: 0; padding: 0;';
     backdrop.onclick = closeMobileMenu; // 点击背景也关闭
     document.body.appendChild(backdrop);
     
@@ -55,9 +55,13 @@ function openMobileMenu() {
     
     var content = modal.querySelector('.modal-content');
     if (content) {
-        content.style.display = 'block';
+        content.style.display = 'flex';
         content.style.visibility = 'visible';
         content.style.opacity = '1';
+        // 清除可能残留的关闭动画样式
+        content.style.transform = '';
+        content.style.transition = '';
+        content.style.willChange = '';
     }
     
     // 如果 jQuery 可用，也尝试使用 Bootstrap modal（双重保险）
@@ -72,7 +76,7 @@ function openMobileMenu() {
     return false;
 }
 
-// 全局函数：关闭移动端菜单（丝滑动画）
+// 全局函数：关闭移动端菜单（Bootstrap 5 风格的淡出动画）
 function closeMobileMenu() {
     var modal = document.getElementById('menuModal');
     
@@ -80,24 +84,27 @@ function closeMobileMenu() {
         return false;
     }
     
-    // 先添加 fade class，然后移除 in class（触发淡出动画）
+    // 添加 fade class，移除 in class（触发淡出动画）
     modal.classList.add('fade');
-    modal.style.transition = 'opacity 0.3s ease-out';
+    modal.classList.remove('in');
+    
+    // 设置淡出过渡
+    modal.style.transition = 'opacity 0.15s linear';
     modal.style.opacity = '0';
     
     // 同时淡出 backdrop
     var backdrop = document.querySelector('.modal-backdrop');
     if (backdrop) {
-        backdrop.style.transition = 'opacity 0.3s ease-out';
+        backdrop.style.transition = 'opacity 0.15s linear';
         backdrop.style.opacity = '0';
     }
     
-    // 等待动画完成后隐藏
+    // 等待动画完成后隐藏（动画时长150ms，Bootstrap 5标准）
     setTimeout(function() {
-        modal.classList.remove('in');
         modal.style.display = 'none';
         modal.style.visibility = 'hidden';
-        modal.style.opacity = '0';
+        modal.style.opacity = '';
+        modal.style.transition = '';
         
         // body 移除 modal-open class
         document.body.classList.remove('modal-open');
@@ -107,7 +114,7 @@ function closeMobileMenu() {
         if (backdrop) {
             backdrop.remove();
         }
-    }, 300);
+    }, 150);
     
     // 如果 jQuery 可用，也尝试使用 Bootstrap modal
     if (typeof jQuery !== 'undefined' && typeof jQuery.fn.modal !== 'undefined') {
@@ -137,10 +144,16 @@ $(function () {
     $("#ty_header").load("ty_header.html", function () {
         var matchKey = window.location.pathname;
         menu_active(matchKey);
+        // Header加载完成后立即确保logo垂直居中
+        ensureLogoDisplay();
+        ensureLogoDisplayNative();
     });
     $("#ty_header_news").load("ty_header_news.html", function () {
         var matchKey = window.location.pathname;
         menu_active(matchKey);
+        // Header加载完成后立即确保logo垂直居中
+        ensureLogoDisplay();
+        ensureLogoDisplayNative();
     });
     $("#ty_footer").load("ty_footer.html", function () {
         var myDate = new Date();

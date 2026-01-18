@@ -280,7 +280,8 @@
 							
 							if ($field.length > 0 && errorText.indexOf('必須項目') >= 0) {
 								var fieldLabel = getFieldLabel($field);
-								var newErrorText = fieldLabel + 'は必須項目です';
+								// 件名の場合は「件名」を付けないで他のエラーメッセージと統一
+								var newErrorText = (fieldLabel === '件名') ? '* 必須項目です' : fieldLabel + 'は必須項目です';
 								$content.text(newErrorText);
 							}
 						});
@@ -391,7 +392,7 @@
 					$('#agreeError').html(
 						'<span class="inquire-required">' +
 							'<i class="fa fa-exclamation-triangle" aria-hidden="true"></i>' +
-							' * 個人情報の取り扱いについての同意は必須項目です' +
+							' * 必須項目です' +
 						'</span>'
 					);
 					isValid = false;
@@ -599,7 +600,9 @@
 								
 								// エラーメッセージを更新
 								if (errorText.indexOf('必須項目') >= 0 && fieldLabel) {
-									$content.text(fieldLabel + 'は必須項目です');
+									// 件名の場合は「件名」を付けないで他のエラーメッセージと統一
+									var newErrorText = (fieldLabel === '件名') ? '* 必須項目です' : fieldLabel + 'は必須項目です';
+									$content.text(newErrorText);
 								}
 							}
 						});
